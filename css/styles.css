@@ -375,6 +375,7 @@ button {
 .overflow-y-auto { overflow-y: auto; }
 .fill-current { fill: currentColor; }
 .opacity-0 { opacity: 0; }
+.opacity-80 { opacity: 0.8; }
 .opacity-100 { opacity: 1; }
 .pointer-events-none { pointer-events: none; }
 .cursor-pointer { cursor: pointer; }
@@ -682,6 +683,7 @@ button {
 #kenapa-abr,
 #tim-kami,
 #contact-us,
+#customer-service,
 #app-footer {
   scroll-margin-top: 112px;
 }
@@ -1008,4 +1010,80 @@ button {
 
 .faq-btn:hover {
   background-color: #f8fafc;
+}
+
+/* Navbar Contact Us -> Customer Service Dropdown */
+.nav-dropdown-parent {
+  position: relative;
+}
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 240px;
+  padding-top: 0.5rem;
+  z-index: 60;
+}
+
+.nav-dropdown-parent:hover .nav-dropdown-menu,
+.nav-dropdown-parent:focus-within .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 0.5rem;
+}
+
+.nav-dropdown-item {
+  display: block;
+  padding: 0.65rem 0.95rem;
+  background-color: #0b132b;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.85rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.nav-dropdown-item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-top-left-radius: 0.65rem;
+  border-top-right-radius: 0.65rem;
+}
+
+.nav-dropdown-item:last-child {
+  border-bottom-left-radius: 0.65rem;
+  border-bottom-right-radius: 0.65rem;
+}
+
+.nav-dropdown-item:hover {
+  background-color: var(--brand-orange);
+  color: #ffffff;
+}
+
+#cs-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 1023px) {
+  #cs-channels-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  #cs-channels-grid {
+    grid-template-columns: 1fr;
+  }
 }

@@ -27,18 +27,44 @@ window.ABR.initHeader = function initHeader() {
   const desktopLinksHtml = navigation
     .map((item) => {
       const active = isActive(item);
+      const hasChildren = Array.isArray(item.children) && item.children.length > 0;
+      const linkClass = `py-2 text-[15px] whitespace-nowrap border-b-2 transition-colors inline-flex items-center gap-1 ${
+        active
+          ? "text-white font-medium border-brand-periwinkle"
+          : "text-white/90 border-transparent hover:text-white hover:border-brand-periwinkle/80"
+      }`;
+
+      if (!hasChildren) {
+        return `
+          <li>
+            <a href="${item.href}" class="${linkClass}">${item.label}</a>
+          </li>
+        `;
+      }
+
+      const subHtml = item.children
+        .map(
+          (sub) => `
+            <a
+              href="${sub.href}"
+              ${sub.external ? 'target="_blank" rel="noopener noreferrer"' : ""}
+              class="nav-dropdown-item"
+            >
+              ${sub.label}
+            </a>
+          `
+        )
+        .join("");
+
       return `
-        <li>
-          <a
-            href="${item.href}"
-            class="py-2 text-[15px] whitespace-nowrap border-b-2 transition-colors ${
-              active
-                ? "text-white font-medium border-brand-periwinkle"
-                : "text-white/90 border-transparent hover:text-white hover:border-brand-periwinkle/80"
-            }"
-          >
-            ${item.label}
+        <li class="nav-dropdown-parent relative">
+          <a href="${item.href}" class="${linkClass}" aria-haspopup="true">
+            <span>${item.label}</span>
+            <span class="text-[11px] opacity-80" aria-hidden="true">&#9662;</span>
           </a>
+          <div class="nav-dropdown-menu" role="menu">
+            ${subHtml}
+          </div>
         </li>
       `;
     })
@@ -47,6 +73,24 @@ window.ABR.initHeader = function initHeader() {
   const mobileLinksHtml = navigation
     .map((item) => {
       const active = isActive(item);
+      const subLinks = Array.isArray(item.children)
+        ? `<ul class="pl-3 space-y-0.5 border-b border-white/10 pb-2">${item.children
+            .map(
+              (sub) => `
+                <li>
+                  <a
+                    href="${sub.href}"
+                    ${sub.external ? 'target="_blank" rel="noopener noreferrer"' : ""}
+                    class="block py-2 text-[13px] text-white/80 hover:text-brand-gold transition-colors"
+                  >
+                    &rsaquo; ${sub.label}
+                  </a>
+                </li>
+              `
+            )
+            .join("")}</ul>`
+        : "";
+
       return `
         <li>
           <a
@@ -57,6 +101,7 @@ window.ABR.initHeader = function initHeader() {
           >
             ${item.label}
           </a>
+          ${subLinks}
         </li>
       `;
     })

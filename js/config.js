@@ -66,6 +66,19 @@ window.ABR.CONFIG = {
     { label: "Keajaiban Nusantara", href: window.ABR.getCategoryUrl("budaya-kuliner"), key: "budaya-kuliner" },
     { label: "Surga Tersembunyi", href: window.ABR.getCategoryUrl("gunung-alam"), key: "gunung-alam" },
     { label: "Opsi Menu", href: window.ABR.getOpsiMenuUrl(), key: "opsi-menu" },
-    { label: "Contact Us", href: window.ABR.getContactUrl(), key: "contact" }
+    {
+      label: "Contact Us",
+      href: window.ABR.getContactUrl(),
+      key: "contact",
+      children: [
+        { label: "Hubungi Kami", href: window.ABR.getContactUrl() },
+        { label: "Customer Service (Live Chat)", href: `${window.ABR.getContactUrl()}#customer-service` },
+        {
+          label: "WhatsApp CS (087715903938)",
+          href: "https://wa.me/6287715903938?text=Halo%20Customer%20Service%20ABR%20Tour%2C%20saya%20butuh%20bantuan.",
+          external: true
+        }
+      ]
+    }
   ]
 };

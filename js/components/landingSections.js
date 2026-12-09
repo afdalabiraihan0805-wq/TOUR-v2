@@ -228,7 +228,7 @@ window.ABR.renderContactPanel = function renderContactPanel(contactMount, option
               </ul>
 
               <!-- Live Customer Service Widget -->
-              <div class="cs-box mb-5">
+              <div ${withBackdrop ? 'id="customer-service"' : 'id="cs-widget-box"'} class="cs-box mb-5">
                 <div class="cs-header">
                   <div class="flex items-center gap-2">
                     <span class="cs-status-dot"></span>
