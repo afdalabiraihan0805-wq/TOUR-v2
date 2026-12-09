@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABR Tour &amp; Travel - Open Trip &amp; Private Trip Indonesia</title>
+  <meta
+    name="description"
+    content="Jelajahi keindahan Indonesia bersama ABR Tour & Travel. Tersedia Open Trip, Private Trip, Gunung & Alam, Tour Sepeda Alam, Foto Dokumentasi, serta Budaya & Kuliner."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=DM+Serif+Display:ital@0;1&family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css?v=20261210-1" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: "DM Sans", system-ui, sans-serif; color: #191d2a; background: #fff; }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    #app-top-shell { position: fixed; top: 0; left: 0; right: 0; z-index: 50; }
+    #home { position: relative; overflow: hidden; min-height: 680px; background: #0b132b; color: #fff; }
+    #hero-bg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0; }
+    #features-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+    #open-trip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+    #why-choose-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+    @media (max-width: 1023px) { #features-grid, #open-trip-grid, #why-choose-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 639px) { #features-grid, #open-trip-grid, #why-choose-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="bg-white text-brand-ink font-sans antialiased selection:bg-brand-orange selection:text-white">
+  <div id="app-top-shell" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div id="app-announcement"></div>
+    <header id="app-header"></header>
+  </div>
+
+  <main>
+    <div id="app-hero"></div>
+
+    <section id="kategori-layanan" class="relative z-20 -mt-20 sm:-mt-28 lg:-mt-32 pb-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-[32px] sm:rounded-[40px] shadow-[0_15px_70px_-10px_rgba(0,0,0,0.15)] px-6 py-9 sm:px-10 sm:py-11">
+          <div class="text-center max-w-2xl mx-auto mb-7">
+            <p class="text-xs font-bold uppercase tracking-widest text-brand-periwinkle mb-2">
+              Quick Discover &bull; Category Showcase
+            </p>
+            <h2 class="font-serif text-2xl sm:text-3xl text-brand-navy">
+              Pilih Kategori Wisata Favoritmu
+            </h2>
+          </div>
+          <div id="features-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paket-open-trip" class="py-14 sm:py-20 bg-slate-50 scroll-mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-orange mb-2">
+            Terpopuler &amp; Best Seller
+          </p>
+          <h2 class="font-serif text-3xl sm:text-5xl text-brand-navy mb-4">
+            Paket Open Trip Pilihan
+          </h2>
+          <span class="block w-16 h-1 bg-brand-periwinkle rounded mx-auto mb-4"></span>
+          <p class="text-slate-600 font-light text-base">
+            Pilih destinasi impianmu: Bromo, Dieng, Labuan Bajo, Bali, Lombok, hingga Raja Ampat. Klik <strong>Lihat Detail</strong> atau tambahkan langsung ke <strong>Keranjang</strong>.
+          </p>
+        </div>
+
+        <div id="open-trip-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <section id="kenapa-abr" class="py-16 sm:py-20 bg-brand-navy text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="font-serif text-3xl sm:text-5xl text-white mb-4">
+            Kenapa Pilih ABR Tour?
+          </h2>
+          <span class="block w-16 h-1 bg-brand-gold rounded mx-auto mb-4"></span>
+          <p class="text-white/80 font-light text-base">
+            Kami memastikan setiap perjalanan terasa aman, nyaman, rapi terorganisir, dan penuh kenangan berharga.
+          </p>
+        </div>
+
+        <div id="why-choose-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="tim-kami" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-periwinkle mb-2">
+            Lokal &amp; Berpengalaman
+          </p>
+          <h2 class="font-serif text-3xl sm:text-5xl text-brand-navy mb-4">
+            Tim Kami
+          </h2>
+          <span class="block w-16 h-1 bg-brand-periwinkle rounded mx-auto mb-4"></span>
+          <p class="text-slate-600 font-light text-base">
+            Di balik perjalanan indahmu, ada tim lokal Surakarta &amp; Sukoharjo yang mencintai Indonesia dan siap menemanimu menjelajahi setiap sudutnya.
+          </p>
+        </div>
+
+        <div id="team-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <section id="contact-us" class="contact-section relative overflow-hidden py-16 sm:py-20 bg-brand-navy">
+      <div id="contact-mount"></div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <div id="app-cart-drawer"></div>
+  <div id="app-detail-modal"></div>
+
+  <script defer src="js/config.js?v=20261210-1"></script>
+  <script defer src="js/data/landingData.js?v=20261210-1"></script>
+  <script defer src="js/components/announcementBar.js?v=20261210-1"></script>
+  <script defer src="js/components/header.js?v=20261210-1"></script>
+  <script defer src="js/components/hero.js?v=20261210-1"></script>
+  <script defer src="js/components/cartDrawer.js?v=20261210-1"></script>
+  <script defer src="js/components/detailModal.js?v=20261210-1"></script>
+  <script defer src="js/components/landingSections.js?v=20261210-1"></script>
+  <script defer src="js/components/footer.js?v=20261210-1"></script>
+  <script defer src="js/main.js?v=20261210-1"></script>
+</body>
+</html>

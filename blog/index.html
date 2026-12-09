@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Panduan Wisata - ABR Tour &amp; Travel</title>
+  <meta
+    name="description"
+    content="Blog & panduan wisata ABR Tour: tips sunrise Bromo, open trip Dieng, itinerary Labuan Bajo, rute sepeda alam, dan wisata budaya kuliner Nusantara."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=DM+Serif+Display:ital@0;1&family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../css/styles.css?v=20261210-1" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: "DM Sans", system-ui, sans-serif; color: #191d2a; background: #f8fafc; }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    #app-top-shell { position: fixed; top: 0; left: 0; right: 0; z-index: 50; }
+  </style>
+  <script>
+    window.ABR_BASE_PATH = "../";
+  </script>
+</head>
+<body data-page-key="blog" class="bg-slate-50 text-brand-ink font-sans antialiased selection:bg-brand-orange selection:text-white">
+  <div id="app-top-shell" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div id="app-announcement"></div>
+    <header id="app-header"></header>
+  </div>
+
+  <main>
+    <section id="blog-hero"></section>
+
+    <section class="py-14 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div id="blog-filters" class="flex flex-wrap items-center gap-2 mb-8"></div>
+        <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <div id="app-cart-drawer"></div>
+  <div id="app-detail-modal"></div>
+  <div id="blog-reader-modal"></div>
+
+  <script defer src="../js/config.js?v=20261210-1"></script>
+  <script defer src="../js/data/landingData.js?v=20261210-1"></script>
+  <script defer src="../js/components/announcementBar.js?v=20261210-1"></script>
+  <script defer src="../js/components/header.js?v=20261210-1"></script>
+  <script defer src="../js/components/cartDrawer.js?v=20261210-1"></script>
+  <script defer src="../js/components/detailModal.js?v=20261210-1"></script>
+  <script defer src="../js/components/infoPages.js?v=20261210-1"></script>
+  <script defer src="../js/components/footer.js?v=20261210-1"></script>
+  <script defer src="../js/main.js?v=20261210-1"></script>
+</body>
+</html>
