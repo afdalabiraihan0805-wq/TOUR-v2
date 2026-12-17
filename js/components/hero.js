@@ -7,100 +7,101 @@ window.ABR.initHero = function initHero() {
 
   const { hero } = data;
   const slides =
-    Array.isArray(hero.slides) && hero.slides.length > 0
+    hero.slides && hero.slides.length
       ? hero.slides
       : [
           {
-            label: "Gunung Bromo, Indonesia",
+            label: "Indonesia",
             image: hero.bgPrimary,
-            alt: "Panorama matahari terbit Gunung Bromo Indonesia",
+            alt: "Panorama pegunungan Indonesia",
             subtitle: hero.subtitle
           }
         ];
 
   const waHref = `https://wa.me/${data.waCheckoutNumber || "6287715903938"}?text=${encodeURIComponent(
-    "Halo ABR Tour, saya ingin konsultasi paket Open Trip / Private Trip."
+    "Halo ABR Tour, saya ingin bertanya tentang paket Open Trip dan Private Trip."
   )}`;
 
-  const badgesHtml = (hero.highlights || [])
+  const slideCount = slides.length;
+  const slideWidthPct = 100 / slideCount;
+
+  const slidesHtml = slides
     .map(
-      (item) => `
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-xs font-medium text-white/95">
-          <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
-          <span>${item}</span>
-        </span>
+      (s, i) => `
+        <div
+          class="hero-slide relative shrink-0 h-full overflow-hidden flex items-center"
+          style="width: ${slideWidthPct}%;"
+          data-slide-idx="${i}"
+        >
+          <img
+            src="${s.image}"
+            alt="${s.alt}"
+            class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <div class="hero-scrim"></div>
+          <div class="hero-zoom-content relative z-10 max-w-6xl mx-auto px-12 sm:px-16 pt-48 sm:pt-52 pb-40 sm:pb-48 lg:pb-52 w-full">
+            <div class="max-w-4xl text-center sm:text-left">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-brand-gold text-xs font-semibold tracking-wide mb-4 backdrop-blur-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-orange"></span>
+                <span>Destinasi Pilihan &bull; ${s.label}</span>
+              </div>
+
+              <h1 class="font-serif text-4xl sm:text-5xl lg:text-[68px] leading-[1.12] tracking-wide text-white uppercase drop-shadow-md">
+                ${hero.titleLine1}
+                <span class="block text-brand-gold mt-1">${hero.titleLine2}</span>
+              </h1>
+
+              <p class="mt-4 text-white/90 text-sm sm:text-base font-light max-w-2xl leading-relaxed mx-auto sm:mx-0">
+                ${s.subtitle || hero.subtitle}
+              </p>
+
+              <p class="mt-5 font-serif text-xl sm:text-3xl lg:text-4xl tracking-wider text-brand-gold uppercase drop-shadow-[0_3px_12px_rgba(1,9,28,0.8)]">
+                ${hero.tripTypes}
+              </p>
+
+              <div class="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-2.5 text-xs text-white/95">
+                ${hero.highlights
+                  .map(
+                    (badge) => `
+                    <span class="px-3.5 py-1.5 rounded-full bg-black/35 border border-white/20 backdrop-blur-sm">
+                      ${badge}
+                    </span>
+                  `
+                  )
+                  .join("")}
+              </div>
+
+              <div class="mt-8 flex flex-wrap items-center justify-center sm:justify-start gap-3.5">
+                <a
+                  href="${hero.primaryCtaHref}"
+                  class="px-8 py-3.5 rounded-lg bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-sm font-bold uppercase tracking-wider shadow-lg transition-all hover:-translate-y-0.5"
+                >
+                  ${hero.primaryCtaLabel}
+                </a>
+                <a
+                  href="${waHref}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-7 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/35 text-white font-cta text-sm font-semibold uppercase tracking-wide backdrop-blur-sm transition-colors"
+                >
+                  ${hero.secondaryCtaLabel}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
       `
     )
     .join("");
 
-  const slideWidthPct = (100 / slides.length).toFixed(4);
-  const slidesHtml = slides
-    .map((slide, idx) => {
-      const headingTag = idx === 0 ? "h1" : "h2";
-      return `
-        <div
-          class="hero-slide relative overflow-hidden flex items-center justify-center text-center pt-48 sm:pt-52 pb-40 sm:pb-48 lg:pb-52 bg-brand-navy"
-          style="width: ${slideWidthPct}%; flex-shrink: 0; min-height: inherit;"
-        >
-          <img
-            src="${slide.image}"
-            alt="${slide.alt}"
-            data-slide-img="${idx}"
-            class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center"
-          />
-          <div class="hero-scrim" aria-hidden="true"></div>
-
-          <div class="hero-zoom-content relative z-10 max-w-4xl mx-auto px-12 sm:px-16">
-            <div class="flex flex-wrap items-center justify-center gap-2 mb-5">
-              ${badgesHtml}
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-orange/90 text-white text-xs font-semibold">
-                ${slide.label}
-              </span>
-            </div>
-
-            <${headingTag} class="font-serif text-3xl sm:text-5xl lg:text-[68px] leading-[1.12] tracking-wide text-white drop-shadow-md mb-4">
-              ${hero.titleLine1}<br />
-              ${hero.titleLine2}
-            </${headingTag}>
-
-            <p class="text-white/95 text-sm sm:text-lg font-light max-w-2xl mx-auto mb-4 leading-relaxed">
-              ${slide.subtitle}
-            </p>
-
-            <p class="font-serif text-xl sm:text-3xl lg:text-4xl tracking-widest text-brand-gold drop-shadow-[0_3px_12px_rgba(1,9,28,0.8)] mb-7">
-              ${hero.tripTypes}
-            </p>
-
-            <div class="flex flex-wrap items-center justify-center gap-4">
-              <a
-                href="${hero.primaryCtaHref}"
-                class="inline-block px-8 py-4 rounded-lg bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-sm font-bold tracking-wider uppercase transition-all hover:-translate-y-0.5 shadow-lg"
-              >
-                ${hero.primaryCtaLabel}
-              </a>
-              <a
-                href="${waHref}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-block px-7 py-4 rounded-lg bg-white/10 hover:bg-white/20 border border-white/35 backdrop-blur-sm text-white font-cta text-sm font-bold tracking-wider uppercase transition-all hover:-translate-y-0.5"
-              >
-                ${hero.secondaryCtaLabel}
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
-    })
-    .join("");
-
   const dotsHtml = slides
     .map(
-      (slide, idx) => `
+      (s, i) => `
         <button
           type="button"
-          class="hero-dot ${idx === 0 ? "is-active" : ""}"
-          data-slide-dot="${idx}"
-          aria-label="Pilih slide ${idx + 1}: ${slide.label}"
+          class="hero-dot ${i === 0 ? "is-active" : ""}"
+          aria-label="Slide ${i + 1}: ${s.label}"
+          data-dot="${i}"
         ></button>
       `
     )
@@ -109,123 +110,83 @@ window.ABR.initHero = function initHero() {
   mount.innerHTML = `
     <section
       id="home"
-      class="hero-banner relative overflow-hidden min-h-[680px] lg:min-h-[760px] bg-brand-navy"
+      class="hero-banner relative overflow-hidden min-h-[680px] lg:min-h-[760px] flex items-center bg-brand-navy"
     >
-      <!-- Full-Content Horizontal Slider Track -->
-      <div
-        id="hero-slider-track"
-        class="hero-slider-track"
-        style="width: ${slides.length * 100}%; min-height: inherit;"
-      >
-        ${slidesHtml}
+      <div class="hero-slider-viewport">
+        <div
+          id="hero-slider-track"
+          class="hero-slider-track"
+          style="width: ${slideCount * 100}%;"
+        >
+          ${slidesHtml}
+        </div>
       </div>
 
-      <!-- Prev / Next Slider Controls -->
-      <button
-        type="button"
-        id="hero-prev-btn"
-        class="hero-arrow hero-arrow--prev"
-        aria-label="Slide sebelumnya"
-      >
+      <button type="button" id="hero-prev" aria-label="Slide sebelumnya" class="hero-arrow hero-arrow--prev">
         &#10094;
       </button>
-      <button
-        type="button"
-        id="hero-next-btn"
-        class="hero-arrow hero-arrow--next"
-        aria-label="Slide berikutnya"
-      >
+      <button type="button" id="hero-next" aria-label="Slide berikutnya" class="hero-arrow hero-arrow--next">
         &#10095;
       </button>
 
-      <!-- Slider Dots -->
-      <div id="hero-dots" class="hero-dots hero-dots--overlay" role="tablist" aria-label="Navigasi slide banner">
-        ${dotsHtml}
-      </div>
+      <div id="hero-dots" class="hero-dots hero-dots--overlay">${dotsHtml}</div>
     </section>
   `;
 
-  const heroSection = document.getElementById("home");
+  const banner = document.getElementById("home");
   const topShell = document.getElementById("app-top-shell");
-  const slideEls = mount.querySelectorAll(".hero-slide");
-  const syncHeroSpacing = () => {
-    if (!topShell) return;
+  const track = document.getElementById("hero-slider-track");
+  const dotsWrap = document.getElementById("hero-dots");
+
+  const syncHeroTopSpacing = () => {
+    if (!topShell || !banner) return;
     if (window.scrollY <= 40) {
       const topH = topShell.getBoundingClientRect().height;
-      const padTop = `${Math.ceil(topH + 40)}px`;
-      slideEls.forEach((el) => {
-        el.style.paddingTop = padTop;
+      banner.querySelectorAll(".hero-zoom-content").forEach((contentEl) => {
+        contentEl.style.paddingTop = `${Math.ceil(topH + 28)}px`;
       });
     }
   };
-  syncHeroSpacing();
-  window.addEventListener("resize", syncHeroSpacing);
-  const promoCloseBtn = document.getElementById("promo-close-btn");
-  if (promoCloseBtn) {
-    promoCloseBtn.addEventListener("click", () => setTimeout(syncHeroSpacing, 50));
-  }
+  syncHeroTopSpacing();
+  window.addEventListener("resize", syncHeroTopSpacing);
 
-  // Fallback for any slide image error
-  mount.querySelectorAll("[data-slide-img]").forEach((img) => {
-    if (hero.bgFallback) {
-      img.addEventListener(
-        "error",
-        () => {
-          if (img.src !== hero.bgFallback) {
-            img.src = hero.bgFallback;
-          }
-        },
-        { once: true }
-      );
-    }
-  });
+  let activeIndex = 0;
+  let autoTimer = null;
 
-  // Pure Horizontal Slider Autoplay (keeps sliding automatically even when hovered)
-  const track = document.getElementById("hero-slider-track");
-  const prevBtn = document.getElementById("hero-prev-btn");
-  const nextBtn = document.getElementById("hero-next-btn");
-  const dotBtns = mount.querySelectorAll("[data-slide-dot]");
-
-  let currentSlide = 0;
-  let timerId = null;
-
-  const goToSlide = (index) => {
-    currentSlide = (index + slides.length) % slides.length;
+  const goToSlide = (idx) => {
+    activeIndex = (idx + slideCount) % slideCount;
     if (track) {
-      const shiftPct = (currentSlide * (100 / slides.length)).toFixed(4);
-      track.style.transform = `translateX(-${shiftPct}%)`;
+      track.style.transform = `translate3d(-${(activeIndex * 100) / slideCount}%, 0, 0)`;
     }
-    dotBtns.forEach((dot, idx) => {
-      dot.classList.toggle("is-active", idx === currentSlide);
-    });
+    if (dotsWrap) {
+      dotsWrap.querySelectorAll("[data-dot]").forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === activeIndex);
+      });
+    }
   };
 
-  const startAutoPlay = () => {
-    if (slides.length <= 1) return;
-    if (timerId !== null) window.clearInterval(timerId);
-    timerId = window.setInterval(() => {
-      goToSlide(currentSlide + 1);
-    }, 4000);
+  const resetAutoSlide = () => {
+    if (autoTimer) window.clearInterval(autoTimer);
+    if (slideCount > 1) {
+      autoTimer = window.setInterval(() => goToSlide(activeIndex + 1), 4000);
+    }
   };
 
-  if (prevBtn) {
-    prevBtn.addEventListener("click", () => {
-      goToSlide(currentSlide - 1);
-      startAutoPlay();
-    });
-  }
-  if (nextBtn) {
-    nextBtn.addEventListener("click", () => {
-      goToSlide(currentSlide + 1);
-      startAutoPlay();
-    });
-  }
-  dotBtns.forEach((dot) => {
+  document.getElementById("hero-prev")?.addEventListener("click", () => {
+    goToSlide(activeIndex - 1);
+    resetAutoSlide();
+  });
+  document.getElementById("hero-next")?.addEventListener("click", () => {
+    goToSlide(activeIndex + 1);
+    resetAutoSlide();
+  });
+  dotsWrap?.querySelectorAll("[data-dot]").forEach((dot) => {
     dot.addEventListener("click", () => {
-      goToSlide(Number(dot.dataset.slideDot));
-      startAutoPlay();
+      goToSlide(Number(dot.dataset.dot));
+      resetAutoSlide();
     });
   });
 
-  startAutoPlay();
+  goToSlide(0);
+  resetAutoSlide();
 };

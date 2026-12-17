@@ -48,7 +48,7 @@ window.ABR.initFooter = function initFooter() {
             <li><a href="${homeUrl("#paket-open-trip")}" class="hover:text-brand-orange transition-colors">Open Trip Pilihan</a></li>
             <li><a href="${homeUrl("#kenapa-abr")}" class="hover:text-brand-orange transition-colors">Kenapa Pilih Kami</a></li>
             <li><a href="${homeUrl("#tim-kami")}" class="hover:text-brand-orange transition-colors">Tim Kami</a></li>
-            <li><a href="${window.ABR.getContactUrl ? window.ABR.getContactUrl() : homeUrl("#contact-us")}" class="hover:text-brand-orange transition-colors">Contact Us &amp; FAQ</a></li>
+            <li><a href="${window.ABR.getContactUrl ? window.ABR.getContactUrl() : homeUrl("#contact-us")}" class="hover:text-brand-orange transition-colors">Contact Us &amp; Customer Service</a></li>
             <li>
               <button
                 type="button"
@@ -62,14 +62,14 @@ window.ABR.initFooter = function initFooter() {
         </div>
 
         <div>
-          <h3 class="font-serif text-lg text-white mb-3">Kontak &amp; WhatsApp Resmi</h3>
+          <h3 class="font-serif text-lg text-white mb-3">Kontak &amp; Customer Service</h3>
           <ul class="space-y-2.5 text-sm text-white/80">
             <li>
               <span class="block text-xs text-white/50">Alamat Kantor</span>
               <span>${utilityBar.address}, Jawa Tengah</span>
             </li>
             <li>
-              <span class="block text-xs text-white/50">WhatsApp Booking &amp; Checkout</span>
+              <span class="block text-xs text-white/50">WhatsApp Booking &amp; Customer Service</span>
               <a
                 href="${waHref}"
                 target="_blank"

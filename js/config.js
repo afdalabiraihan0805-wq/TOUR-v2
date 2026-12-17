@@ -4,7 +4,7 @@ const isFileProtocol = window.location.protocol === "file:";
 const basePath = window.ABR_BASE_PATH || "";
 
 window.ABR.getCategoryUrl = function getCategoryUrl(slug) {
-  return isFileProtocol ? `${basePath}paket/${slug}/index.html` : `/paket/${slug}`;
+  return isFileProtocol ? `${basePath}paket/${slug}/index.html` : `/paket/${slug}/`;
 };
 
 window.ABR.getBlogUrl = function getBlogUrl() {
@@ -63,7 +63,22 @@ window.ABR.CONFIG = {
     { label: "Home", href: window.ABR.getHomeUrl(), key: "home" },
     { label: "Blog", href: window.ABR.getBlogUrl(), key: "blog" },
     { label: "Tentang", href: window.ABR.getAboutUrl(), key: "tentang" },
-    { label: "Produk", href: "#paket-open-trip" },
-    { label: "Contact Us", href: window.ABR.getContactUrl(), key: "contact" }
+    { label: "Keajaiban Nusantara", href: window.ABR.getCategoryUrl("budaya-kuliner"), key: "budaya-kuliner" },
+    { label: "Surga Tersembunyi", href: window.ABR.getCategoryUrl("gunung-alam"), key: "gunung-alam" },
+    { label: "Opsi Menu", href: window.ABR.getOpsiMenuUrl(), key: "opsi-menu" },
+    {
+      label: "Contact Us",
+      href: window.ABR.getContactUrl(),
+      key: "contact",
+      children: [
+        { label: "Hubungi Kami", href: window.ABR.getContactUrl() },
+        { label: "Customer Service (Live Chat)", href: `${window.ABR.getContactUrl()}#customer-service` },
+        {
+          label: "WhatsApp CS (087715903938)",
+          href: "https://wa.me/6287715903938?text=Halo%20Customer%20Service%20ABR%20Tour%2C%20saya%20butuh%20bantuan.",
+          external: true
+        }
+      ]
+    }
   ]
 };

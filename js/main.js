@@ -14,6 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (window.ABR && typeof window.ABR.initDetailModal === "function") {
     window.ABR.initDetailModal();
   }
+
   const pageKey = document.body.dataset.pageKey;
   if (document.body.dataset.categorySlug) {
     if (window.ABR && typeof window.ABR.initCategoryPage === "function") {
@@ -38,6 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
   } else if (window.ABR && typeof window.ABR.initLandingSections === "function") {
     window.ABR.initLandingSections();
   }
+
   if (window.ABR && typeof window.ABR.initFooter === "function") {
     window.ABR.initFooter();
   }

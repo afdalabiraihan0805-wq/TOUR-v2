@@ -106,921 +106,592 @@ window.ABR.LANDING_DATA = {
 
   openTrips: [
     {
-      id: "bromo",
-      badge: "Favorit • 1 Hari",
-      duration: "1 Hari (Midnight – Siang)",
-      title: "Bromo",
-      location: "Jawa Timur",
-      price: 550000,
-      priceDisplay: "IDR 550.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1666887799869-4fbeda25d17f?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Berburu golden sunrise di Penanjakan, jelajah Kawah Bromo, Pasir Berbisik, hingga Bukit Teletubbies dengan Jeep 4x4.",
-      itinerary: [
-        "00.00 WIB — Penjemputan peserta di meeting point & perjalanan menuju Tosari / Wonokitri",
-        "03.00 WIB — Naik Jeep 4x4 menuju Sunrise Point (Penanjakan / Kingkong Hill)",
-        "06.00 WIB — Eksplorasi Kawah Bromo, Pura Luhur Poten & Lautan Pasir",
-        "08.30 WIB — Foto di Savana Bukit Teletubbies & Pasir Berbisik",
-        "10.30 WIB — Perjalanan kembali ke meeting point & trip selesai"
-      ],
-      includes: [
-        "Jeep 4x4 Hartop PP selama tur Bromo",
-        "Tiket masuk Taman Nasional Bromo Tengger Semeru",
-        "Driver Jeep berpengalaman & guide lokal",
-        "Dokumentasi foto perjalanan & air mineral"
-      ],
-      excludes: [
-        "Transportasi menuju meeting point",
-        "Sewa kuda menuju kaki Kawah Bromo",
-        "Pengeluaran pribadi & makan di luar jadwal"
-      ]
-    },
-    {
-      id: "dieng",
-      badge: "Hemat • 2H1M",
+      id: "open-bromo",
+      title: "Bromo Sunrise",
+      location: "Bromo, Jawa Timur",
       duration: "2 Hari 1 Malam",
-      title: "Dieng",
+      price: 550000,
+      image: "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Jelajahi Penanjakan sunrise, Kawah Bromo, Pasir Berbisik, dan Bukit Teletubbies naik Jeep 4x4.",
+      description:
+        "Paket Open Trip Bromo Sunrise membawa Anda menikmati matahari terbit terbaik di Penanjakan, berfoto bersama Jeep Hardtop di Lautan Pasir, hingga trekking ringan menuju bibir Kawah Bromo.",
+      itinerary: [
+        "Hari 1: Penjemputan meeting point Malang/Surabaya, perjalanan ke kawasan Bromo & briefing trip.",
+        "Hari 2: Jeep 4x4 menuju Penanjakan Sunrise, Lembah Widodaren, Kawah Bromo, Pasir Berbisik & Savana Teletubbies, lalu kembali ke kota asal."
+      ],
+      included: [
+        "Transportasi AC PP dari meeting point",
+        "Jeep Hardtop 4x4 Bromo (4 destinasi)",
+        "Tiket masuk Taman Nasional Bromo",
+        "Tour leader lokal & dokumentasi foto"
+      ],
+      excluded: [
+        "Pengeluaran pribadi & makan di luar jadwal",
+        "Sewa kuda menuju kaki kawah (opsional)",
+        "Jaket / sarung tangan pribadi"
+      ]
+    },
+    {
+      id: "open-dieng",
+      title: "Dieng Plateau",
       location: "Wonosobo, Jawa Tengah",
+      duration: "2 Hari 1 Malam",
       price: 350000,
-      priceDisplay: "IDR 350.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1705683227307-788654338076?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Menyaksikan negeri di atas awan Bukit Sikunir, Kompleks Candi Arjuna, Kawah Sikidang, Telaga Warna, hingga kuliner khas Dieng.",
+      image: "https://images.unsplash.com/photo-1559628233-100c798642d4?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Nikmati Golden Sunrise Sikunir, Kompleks Candi Arjuna, Kawah Sikidang, dan Telaga Warna.",
+      description:
+        "Open Trip santai menyusuri negeri atas awan Dieng Plateau dari kawasan Surakarta/Yogyakarta dengan penginapan hangat dan pemandu lokal ramah.",
       itinerary: [
-        "Hari 1 (08.00) — Perjalanan menuju Dieng, kunjungan Candi Arjuna & Kawah Sikidang",
-        "Hari 1 (15.00) — Menikmati Telaga Warna, Batu Pandang Ratapan Angin & kuliner Mie Ongklok",
-        "Hari 1 (19.00) — Check-in homestay hangat & istirahat",
-        "Hari 2 (04.00) — Trekking ringan ke Puncak Bukit Sikunir mengejar Golden Sunrise",
-        "Hari 2 (09.00) — Belanja oleh-oleh khas Carica & perjalanan pulang"
+        "Hari 1: Keberangkatan menuju Dieng, kunjungan Candi Arjuna, Kawah Sikidang & check-in homestay.",
+        "Hari 2: Pendakian ringan Golden Sunrise Bukit Sikunir, Telaga Warna & Batu Ratapan Angin, lalu pulang."
       ],
-      includes: [
-        "Transportasi AC nyaman PP & driver berpengalaman",
-        "Homestay 1 malam di dataran tinggi Dieng",
-        "Tiket wisata Bukit Sikunir, Candi Arjuna, Kawah Sikidang & Batu Pandang",
-        "Tour leader lokal & dokumentasi perjalanan"
+      included: [
+        "Transportasi wisata AC PP + BBM & driver",
+        "Homestay 1 malam (sharing room)",
+        "Tiket seluruh objek wisata Dieng",
+        "Dokumentasi foto perjalanan"
       ],
-      excludes: [
-        "Makan di luar paket yang tertera",
-        "Sewa perlengkapan pribadi (jaket, sarung tangan)",
-        "Oleh-oleh & pengeluaran pribadi"
+      excluded: [
+        "Makan di luar program",
+        "Kebutuhan pribadi & oleh-oleh carica"
       ]
     },
     {
-      id: "labuan-bajo",
-      badge: "Best Seller • 3H2M",
-      duration: "3 Hari 2 Malam (Sailing Phinisi)",
+      id: "open-labuan-bajo",
       title: "Labuan Bajo & Pulau Padar",
-      location: "Nusa Tenggara Timur",
+      location: "NTT, Indonesia",
+      duration: "3 Hari 2 Malam",
       price: 2500000,
-      priceDisplay: "IDR 2.500.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1508920005420-82c189673623?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Sailing Komodo menikmati puncak ikonik Pulau Padar, Pink Beach, Pulau Komodo, Manta Point, dan Pulau Kelor.",
+      image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Sailing Phinisi ke Pulau Padar, Pink Beach, Pulau Komodo, Taka Makassar & Manta Point.",
+      description:
+        "Pengalaman berlayar di perairan Taman Nasional Komodo selama 3 hari 2 malam lengkap dengan snorkeling, trekking Pulau Padar, dan dokumentasi drone.",
       itinerary: [
-        "Hari 1 — Penjemputan Labuan Bajo, sailing ke Pulau Kelor, Manjarite (snorkeling) & sunset Pulau Kalong",
-        "Hari 2 — Sunrise trekking di Pulau Padar, bersantai di Pink Beach, melihat Komodo di Loh Liang & Manta Point",
-        "Hari 3 — Snorkeling di Pulau Kanawa / Taka Makassar, kembali ke Pelabuhan Labuan Bajo & pengantaran"
+        "Hari 1: Penjemputan bandara/hotel, trekking Pulau Kelor, snorkeling Manjarite & sunset Pulau Kalong.",
+        "Hari 2: Sunrise Pulau Padar, Pink Beach, Pulau Komodo, Taka Makassar & Manta Point.",
+        "Hari 3: Snorkeling Pulau Kanawa dan kembali ke Pelabuhan Labuan Bajo."
       ],
-      includes: [
-        "Kapal Phinisi kabin AC selama 3 hari 2 malam",
-        "Makan 7x di kapal, snack sore, kopi & teh sepuasnya",
-        "Perlengkapan snorkeling, pelampung & sekoci antar pulau",
-        "Dokumentasi foto, video drone & underwater"
+      included: [
+        "Kapal Phinisi AC kabin 3H2M",
+        "Makan 7x + snack, kopi & teh selama berlayar",
+        "Alat snorkeling & life jacket",
+        "Dokumentasi kamera, GoPro & Drone"
       ],
-      excludes: [
+      excluded: [
         "Tiket pesawat PP menuju Labuan Bajo",
-        "Tiket masuk Taman Nasional Komodo & ranger fee",
-        "Tipping kru kapal & kebutuhan pribadi"
+        "Tiket masuk Taman Nasional Komodo"
       ]
     },
     {
-      id: "bali",
-      badge: "Populer • 3H2M",
-      duration: "3 Hari 2 Malam",
+      id: "open-bali-nusa-penida",
       title: "Bali & Nusa Penida",
-      location: "Bali",
-      price: 1250000,
-      priceDisplay: "IDR 1.250.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1523810804307-760585ed63cd?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Eksplor tebing eksotis Kelingking & Diamond Beach Nusa Penida, sunrise Desa Pinggan Kintamani, dan kuliner khas Bali.",
-      itinerary: [
-        "Hari 1 — Penjemputan Bali, wisata budaya Ubud / Desa Pinggan Kintamani & makan malam kuliner lokal",
-        "Hari 2 — Fast boat ke Nusa Penida: Diamond Beach, Atuh Beach, Kelingking Beach & Crystal Bay",
-        "Hari 3 — Belanja oleh-oleh khas Bali, santai di pantai selatan & antar ke bandara/terminal"
-      ],
-      includes: [
-        "Fast boat PP Sanur – Nusa Penida & transport AC selama tur",
-        "Hotel nyaman 2 malam (sekamar berdua) + sarapan",
-        "Tiket wisata Nusa Penida Timur & Barat sesuai rute",
-        "Driver merangkap guide & dokumentasi foto"
-      ],
-      excludes: [
-        "Tiket pesawat / transportasi menuju Bali",
-        "Makan siang & makan malam di luar jadwal hotel",
-        "Pengeluaran pribadi & aktivitas tambahan"
-      ]
-    },
-    {
-      id: "lombok",
-      badge: "Island Hopping • 3H2M",
+      location: "Bali, Indonesia",
       duration: "3 Hari 2 Malam",
-      title: "Lombok",
-      location: "Nusa Tenggara Barat",
-      price: 950000,
-      priceDisplay: "IDR 950.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1581771085083-2353cf475ff5?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Snorkeling 3 Gili (Trawangan, Meno, Air), sepedaan santai keliling Gili Trawangan, Bukit Merese, & wisata budaya Desa Sasak.",
+      price: 1250000,
+      image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Eksplor Kelingking Beach, Broken Beach, Angel's Billabong, Ubud & pantai selatan Bali.",
+      description:
+        "Kombinasi sempurna liburan tropis Pulau Dewata dan pesona tebing dramatis Nusa Penida Barat lengkap dengan fast boat PP dan hotel nyaman.",
       itinerary: [
-        "Hari 1 — Penjemputan Lombok, kunjungan Desa Adat Sade, Pantai Kuta Mandalika & sunset Bukit Merese",
-        "Hari 2 — Island hopping & snorkeling 3 Gili (Air, Meno, Trawangan) + gowes santai keliling Gili Trawangan",
-        "Hari 3 — Wisata kuliner Ayam Taliwang, belanja oleh-oleh mutiara/kaos Lombok & pengantaran pulang"
+        "Hari 1: Check-in hotel Kuta/Seminyak, eksplor Tanah Lot & sunset Seminyak.",
+        "Hari 2: Fast boat ke Nusa Penida (Kelingking, Broken Beach, Angel's Billabong, Crystal Bay).",
+        "Hari 3: Eksplor Ubud Tegalalang & belanja oleh-oleh Krisna sebelum pulang."
       ],
-      includes: [
-        "Transportasi AC selama tur di Lombok & boat hopping 3 Gili",
-        "Penginapan 2 malam dekat pantai + sarapan pagi",
-        "Alat snorkeling & sewa sepeda santai di Gili Trawangan",
-        "Pemandu wisata lokal & dokumentasi"
+      included: [
+        "Hotel bintang 3 selama 2 malam",
+        "Fast boat PP Sanur – Nusa Penida",
+        "Transportasi AC + driver lokal",
+        "Dokumentasi foto liburan"
       ],
-      excludes: [
-        "Tiket pesawat / penyeberangan menuju Lombok",
-        "Makan siang & malam (wisata kuliner mandiri)",
-        "Asuransi perjalanan pribadi"
+      excluded: [
+        "Tiket pesawat/kereta menuju Bali",
+        "Makan siang & makan malam pribadi"
       ]
     },
     {
-      id: "raja-ampat",
-      badge: "Eksklusif • 4H3M",
-      duration: "4 Hari 3 Malam",
+      id: "open-lombok",
+      title: "Lombok",
+      location: "NTB, Indonesia",
+      duration: "3 Hari 2 Malam",
+      price: 950000,
+      image: "https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Snorkeling Gili Trawangan, Pantai Pink Lombok, Bukit Merese & Desa Adat Sade.",
+      description:
+        "Jelajahi pulau seribu masjid dengan air laut jernih Gili Trawangan, pasir unik Pantai Tanjung Aan, serta budaya khas Suku Sasak.",
+      itinerary: [
+        "Hari 1: Eksplor Desa Adat Sade, Pantai Kuta Mandalika & sunset Bukit Merese.",
+        "Hari 2: Hopping island Gili Trawangan, Gili Meno & Gili Air dengan glass-bottom boat.",
+        "Hari 3: Wisata belanja mutiara/oleh-oleh khas Lombok & pengantaran pulang."
+      ],
+      included: [
+        "Hotel 2 malam di area Mataram/Senggigi",
+        "Boat snorkeling Gili + perlengkapan snorkeling",
+        "Transportasi wisata ber-AC & pemandu lokal"
+      ],
+      excluded: [
+        "Tiket penerbangan ke Lombok",
+        "Makan malam & aktivitas air opsional"
+      ]
+    },
+    {
+      id: "open-raja-ampat",
       title: "Raja Ampat",
       location: "Papua Barat Daya",
+      duration: "4 Hari 3 Malam",
       price: 3500000,
-      priceDisplay: "IDR 3.500.000",
-      unit: "/ orang",
-      image: "https://images.unsplash.com/photo-1703769605296-b5ab3cece3d9?auto=format&fit=crop&w=800&q=80",
-      summary:
-        "Surga bahari timur Indonesia: gugusan karst Piaynemo, Wayag, Pasir Timbul, Sawandarek, dan terumbu karang kelas dunia.",
+      image: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=900&q=80",
+      shortDesc: "Puncak Piaynemo, Telaga Bintang, Pasir Timbul, Pulau Arborek & gugusan karst Misool/Wayag.",
+      description:
+        "Surga terumbu karang dunia di timur Indonesia. Paket Open Trip Raja Ampat sudah dirancang efisien dari Sorong menuju Waisai dan Piaynemo.",
       itinerary: [
-        "Hari 1 — Meeting point Pelabuhan Sorong, kapal cepat ke Waisai & check-in penginapan tepi pantai",
-        "Hari 2 — Eksplorasi Piaynemo, Telaga Bintang, Yenbuba, Pasir Timbul & Kampung Wisata Arborek",
-        "Hari 3 — Snorkeling Sawandarek, Friwen Wall & santai di Pantai Friwen",
-        "Hari 4 — Kembali ke Sorong dengan kapal cepat & trip selesai"
+        "Hari 1: Bertemu di Sorong, menyeberang kapal cepat ke Waisai & check-in resort/homestay tepi laut.",
+        "Hari 2: Speedboat ke Puncak Piaynemo, Telaga Bintang, Sauwandarek & Pasir Timbul.",
+        "Hari 3: Snorkeling Desa Wisata Arborek, Yenbuba Jetty & Friwen Wall.",
+        "Hari 4: Kembali ke Sorong & trip selesai."
       ],
-      includes: [
-        "Tiket kapal cepat PP Sorong – Waisai & speedboat tur pulau",
-        "Penginapan homestay tepi pantai 3 malam",
-        "Makan lengkap 3x sehari selama tur & air mineral",
-        "Peralatan snorkeling & dokumentasi drone / action cam"
+      included: [
+        "Kapal cepat Sorong – Waisai PP + Speedboat wisata",
+        "Homestay pinggir pantai 3 malam",
+        "Makan fullboard + air mineral selama trip",
+        "Dokumentasi foto, underwater & drone"
       ],
-      excludes: [
-        "Tiket pesawat PP menuju Bandara Sorong (SOQ)",
-        "PIN / Tarif Layanan Jasa Lingkungan (TLJL) Raja Ampat",
-        "Pengeluaran pribadi & tips guide lokal"
+      excluded: [
+        "Tiket pesawat ke Bandara Domine Eduard Osok Sorong",
+        "Pin/TARIF Jasa Lingkungan Konservasi Raja Ampat"
       ]
     }
   ],
 
   categoryPages: {
     "gunung-alam": {
+      slug: "gunung-alam",
       title: "Paket Gunung & Alam",
       description:
-        "Jelajahi puncak gunung ikonik, kawah aktif, savana, dan lautan awan terbaik Indonesia bersama pemandu berpengalaman ABR Tour.",
-      heroImage: "https://images.unsplash.com/photo-1666138873881-f43934e1ec71?auto=format&fit=crop&w=1200&q=80",
+        "Nikmati keindahan pegunungan, sunrise di atas lautan awan, kawah eksotis, dan udara sejuk Indonesia bersama pemandu berpengalaman ABR Tour.",
+      heroImage:
+        "https://images.unsplash.com/photo-1788967358682-71a47ae8a319?auto=format&fit=crop&w=1600&q=85",
       products: [
         {
-          id: "ga-bromo-sunrise",
-          badge: "Gunung & Alam • 1 Hari",
-          duration: "1 Hari (Midnight – Siang)",
+          id: "ga-bromo",
           title: "Bromo Sunrise",
-          location: "Jawa Timur",
+          location: "Bromo, Jawa Timur",
+          duration: "2 Hari 1 Malam",
           price: 550000,
-          priceDisplay: "IDR 550.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1781813377841-a3a25348ed17?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Paket favorit mengejar golden sunrise Penanjakan, jelajah Kawah Bromo, Pura Luhur Poten, Pasir Berbisik, dan Savana Bukit Teletubbies.",
+          image: "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Sunrise Penanjakan, Jeep 4x4, Kawah Bromo, Pasir Berbisik & Bukit Teletubbies.",
+          description: "Nikmati paket favorit Bromo Sunrise dengan Jeep Hardtop 4x4 dan pemandu lokal ramah.",
           itinerary: [
-            "00.00 WIB — Penjemputan peserta di meeting point & persiapan naik Jeep 4x4",
-            "03.30 WIB — Tiba di Bukit Penanjakan / Kingkong Hill menanti matahari terbit",
-            "06.00 WIB — Menuju Kawah Bromo dan melintasi Lautan Pasir",
-            "08.30 WIB — Sesi foto di Pasir Berbisik & Savana Teletubbies",
-            "11.00 WIB — Kembali ke meeting point"
+            "Hari 1: Berangkat dari meeting point menuju kawasan Tengger.",
+            "Hari 2: Jeep tour ke Penanjakan Sunrise, Kawah Bromo, Pasir Berbisik & Savana Teletubbies."
           ],
-          includes: [
-            "Jeep 4x4 Hartop PP + BBM & driver",
-            "Tiket masuk Taman Nasional Bromo Tengger Semeru",
-            "Guide lokal & dokumentasi foto",
-            "Air mineral selama trip"
-          ],
-          excludes: [
-            "Transportasi dari kota asal ke meeting point",
-            "Sewa kuda menuju kaki kawah",
-            "Makan pribadi & jaket sewa"
-          ]
+          included: ["Transportasi PP", "Jeep 4x4 Bromo", "Tiket TNBTS", "Dokumentasi foto"],
+          excluded: ["Makan pribadi", "Sewa kuda"]
         },
         {
-          id: "ga-dieng-plateau",
-          badge: "Gunung & Alam • 2H1M",
-          duration: "2 Hari 1 Malam",
+          id: "ga-dieng",
           title: "Dieng Plateau",
           location: "Wonosobo, Jawa Tengah",
+          duration: "2 Hari 1 Malam",
           price: 350000,
-          priceDisplay: "IDR 350.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1624731798627-6cea0017de7c?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Menikmati udara sejuk dataran tinggi Dieng, sunrise Bukit Sikunir, Kompleks Candi Arjuna, Kawah Sikidang, dan Telaga Warna.",
+          image: "https://images.unsplash.com/photo-1559628233-100c798642d4?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Golden Sunrise Bukit Sikunir, Telaga Warna, Candi Arjuna & Kawah Sikidang.",
+          description: "Paket wisata dataran tinggi Dieng yang nyaman untuk keluarga, pasangan, maupun solo traveler.",
           itinerary: [
-            "Hari 1 — Perjalanan menuju Dieng, eksplorasi Candi Arjuna, Kawah Sikidang & Batu Pandang",
-            "Hari 1 Malam — Check-in homestay & waktu santai menikmati kuliner hangat Dieng",
-            "Hari 2 Subuh — Trekking Bukit Sikunir berburu Golden Sunrise",
-            "Hari 2 Siang — Telaga Warna, pusat oleh-oleh Carica & pulang"
+            "Hari 1: Kunjungan Kompleks Candi Arjuna & Kawah Sikidang.",
+            "Hari 2: Sunrise Bukit Sikunir, Telaga Warna & Batu Ratapan Angin."
           ],
-          includes: [
-            "Transportasi AC PP & driver",
-            "Homestay 1 malam di Dieng",
-            "Tiket masuk seluruh destinasi utama Dieng",
-            "Tour leader & dokumentasi"
-          ],
-          excludes: [
-            "Makan di luar jadwal",
-            "Jaket tebal / perlengkapan dingin pribadi",
-            "Oleh-oleh pribadi"
-          ]
+          included: ["Transportasi AC PP", "Homestay 1 malam", "Tiket wisata Dieng", "Tour guide"],
+          excluded: ["Pengeluaran pribadi", "Makan di luar jadwal"]
         },
         {
-          id: "ga-kawah-ijen",
-          badge: "Gunung & Alam • 1 Hari",
-          duration: "1 Hari (Midnight Trekking)",
+          id: "ga-ijen",
           title: "Kawah Ijen Blue Fire",
-          location: "Banyuwangi / Bondowoso",
+          location: "Banyuwangi, Jawa Timur",
+          duration: "2 Hari 1 Malam",
           price: 500000,
-          priceDisplay: "IDR 500.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1786388928161-9af773489a24?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Pendakian malam menyaksikan fenomena langka api biru (Blue Fire) Kawah Ijen serta danau asam toska terbesar di dunia.",
+          image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Fenomena api biru langka dunia & panorama kawah toska Taman Wisata Alam Kawah Ijen.",
+          description: "Pendakian malam penuh keajaiban menuju bibir Kawah Ijen ditemani masker gas standar & guide lokal.",
           itinerary: [
-            "23.30 WIB — Penjemputan peserta & perjalanan menuju Paltuding",
-            "01.30 WIB — Briefing, pembagian masker gas & mulai pendakian ke Puncak Ijen",
-            "03.30 WIB — Menyaksikan Blue Fire di bibir kawah & sunrise Kawah Ijen",
-            "07.30 WIB — Turun kembali ke Paltuding & kembali ke meeting point"
+            "Hari 1: Penjemputan Banyuwangi/Surabaya menuju Pos Paltuding.",
+            "Hari 2: Trekking malam Blue Fire Ijen, sunrise puncak Ijen & kembali."
           ],
-          includes: [
-            "Transportasi PP menuju Pos Paltuding",
-            "Tiket masuk TWA Kawah Ijen",
-            "Masker respirator belerang & senter headlamp",
-            "Guide pendakian lokal berlisensi"
-          ],
-          excludes: [
-            "Sewa troli / ojek gunung",
-            "Sarapan & makan pribadi",
-            "Surat keterangan sehat (jika dibutuhkan)"
-          ]
+          included: ["Transportasi PP", "Masker respirator + senter", "Tiket masuk TWA Ijen", "Guide lokal"],
+          excluded: ["Trolley/ojek Ijen", "Makan pribadi"]
         },
         {
-          id: "ga-gunung-prau",
-          badge: "Gunung & Alam • 2H1M",
-          duration: "2 Hari 1 Malam (Camping)",
+          id: "ga-prau",
           title: "Gunung Prau",
-          location: "Dieng, Jawa Tengah (2.565 mdpl)",
+          location: "Wonosobo / Patak Banteng",
+          duration: "2 Hari 1 Malam",
           price: 350000,
-          priceDisplay: "IDR 350.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1571738318198-fda6afce5348?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Pendakian ramah pemula dengan panorama 360° deretan gunung Jawa Tengah (Sindoro, Sumbing, Merbabu, Merapi) dan bukit teletubbies.",
+          image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Trekking ramah pemula dengan view 7 puncak gunung & golden sunrise di Bukit Teletubbies.",
+          description: "Camping ceria di sabana puncak Gunung Prau lengkap dengan tenda, logistik masak, dan pemandu bersahabat.",
           itinerary: [
-            "Hari 1 — Registrasi basecamp Patak Banteng / Dieng, trekking 3–4 jam menuju area camp puncak",
-            "Hari 1 Malam — Mendirikan tenda, makan malam hangat & menikmati taburan bintang",
-            "Hari 2 Subuh — Golden Sunrise di puncak Gunung Prau menghadap Sindoro-Sumbing",
-            "Hari 2 Pagi — Sarapan, bongkar tenda & turun ke basecamp"
+            "Hari 1: Registrasi basecamp Patak Banteng, trekking 3 jam & dirikan tenda camp.",
+            "Hari 2: Golden sunrise Prau, foto puncak, turun ke basecamp & pulang."
           ],
-          includes: [
-            "Simaksi resmi pendakian Gunung Prau",
-            "Tenda kapasitas 4 orang, matras & alat masak bersama",
-            "Makan 2x di gunung + kopi/teh hangat",
-            "Guide pendakian & P3K kelompok"
-          ],
-          excludes: [
-            "Porter pribadi & sleeping bag pribadi",
-            "Transportasi menuju basecamp",
-            "Logistik camilan pribadi"
-          ]
+          included: ["Simaksi pendakian", "Tenda & matras sharing", "Makan 2x di gunung", "Guide pendakian"],
+          excluded: ["Sleeping bag pribadi", "Porter pribadi"]
         },
         {
-          id: "ga-gunung-merbabu",
-          badge: "Gunung & Alam • 2H1M",
-          duration: "2 Hari 1 Malam (Camping)",
+          id: "ga-merbabu",
           title: "Gunung Merbabu",
-          location: "Boyolali / Magelang (3.145 mdpl)",
+          location: "Boyolali / Magelang, Jateng",
+          duration: "2 Hari 1 Malam",
           price: 450000,
-          priceDisplay: "IDR 450.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1575573685828-7c1e20f05124?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Menaklukkan padang savana luas Sabana 1 & Sabana 2 serta Puncak Kenteng Songo dengan pemandangan gagah Gunung Merapi di depan mata.",
+          image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Jalur Selo / Suwanting dengan sabana hijau luas menghadap gagahnya Gunung Merapi.",
+          description: "Open trip pendakian Gunung Merbabu 3.142 mdpl dengan manajemen logistik dan safety briefing lengkap.",
           itinerary: [
-            "Hari 1 — Berkumpul di basecamp Selo / Suwanting, cek perlengkapan & mulai pendakian",
-            "Hari 1 Sore — Mendirikan camp di Sabana 1 / Pos 3, menikmati sunset & makan malam",
-            "Hari 2 Subuh — Summit attack menuju Puncak Triangulasi & Kenteng Songo",
-            "Hari 2 Siang — Kembali ke camp, sarapan & turun menuju basecamp"
+            "Hari 1: Kumpul basecamp Selo, trekking menuju Pos 3 / Sabana 1 & bermalam.",
+            "Hari 2: Summit attack Puncak Kenteng Songo, sarapan hangat & turun ke basecamp."
           ],
-          includes: [
-            "Tiket & booking online TN Gunung Merbabu",
-            "Tenda tim, perlengkapan masak & makan hangat selama camp",
-            "Guide berpengalaman & dokumentasi pendakian",
-            "P3K standar pendakian"
-          ],
-          excludes: [
-            "Perlengkapan pribadi (jaket, sepatu gunung, headlamp)",
-            "Porter barang pribadi",
-            "Transportasi ke basecamp"
-          ]
+          included: ["Tiket TN Gunung Merbabu", "Peralatan camp & logistik", "Makan 3x", "Leader + sweeper"],
+          excluded: ["Transportasi ke basecamp", "Perlengkapan pribadi"]
         },
         {
           id: "ga-rinjani",
-          badge: "Gunung & Alam • 3H2M",
-          duration: "3 Hari 2 Malam",
           title: "Rinjani",
-          location: "Lombok, NTB (3.726 mdpl)",
+          location: "Lombok, NTB",
+          duration: "3 Hari 2 Malam",
           price: 1800000,
-          priceDisplay: "IDR 1.800.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1654046920188-6e7ee051d7a4?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Ekspedisi impian para pendaki menuju Pelawangan Sembalun, Danau Segara Anak, hingga Puncak Gunung Rinjani.",
+          image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Eksplor Pelawangan Sembalun, Danau Segara Anak & Summit Puncak Rinjani 3.726 mdpl.",
+          description: "Ekspedisi mendaki gunung berapi tertinggi kedua di Indonesia didampingi porter tim dan chef gunung.",
           itinerary: [
-            "Hari 1 — Penjemputan Lombok/Sembalun, pendakian via padang savana menuju Pelawangan Sembalun",
-            "Hari 2 — Summit attack Puncak Rinjani (02.00 WITA), turun menuju Danau Segara Anak & berendam air panas",
-            "Hari 3 — Perjalanan turun via jalur Senaru / Torean & pengantaran kembali ke meeting point"
+            "Hari 1: Start Sembalun menuju Pos 3 hingga camp di Pelawangan Sembalun.",
+            "Hari 2: Summit Puncak Rinjani 3.726 mdpl lalu turun santai ke Danau Segara Anak.",
+            "Hari 3: Pemandian air panas & turun menuju Senaru."
           ],
-          includes: [
-            "Tiket masuk TN Gunung Rinjani & asuransi pendakian",
-            "Tenda, matras, sleeping bag tim & porter logistik tim",
-            "Makan 3x sehari selama pendakian + buah & air mineral",
-            "Guide berlisensi & transportasi lokal Sembalun/Senaru"
-          ],
-          excludes: [
-            "Tiket pesawat PP ke Bandara Lombok",
-            "Porter khusus tas pribadi",
-            "Tips guide & porter (sukarela)"
-          ]
+          included: ["Tiket TNGR", "Tenda, matras & sleeping bag", "Porter tim + makan 3x sehari", "Guide resmi"],
+          excluded: ["Tiket pesawat ke Lombok", "Tipping sukarela"]
         }
       ]
     },
 
     "tour-sepeda-alam": {
+      slug: "tour-sepeda-alam",
       title: "Paket Tour Sepeda Alam",
       description:
-        "Gowes santai menikmati pesisir pantai, hutan pinus sejuk, persawahan desa, hingga wisata sejarah kota dengan sepeda terawat dan pemandu.",
-      heroImage: "https://images.unsplash.com/photo-1693684159625-9a387311e756?auto=format&fit=crop&w=1200&q=80",
+        "Gowes santai menikmati suasana pantai, hutan pinus, persawahan, hingga sudut kota bersejarah bersama teman dan keluarga.",
+      heroImage:
+        "https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=1600&q=85",
       products: [
         {
-          id: "sa-sepeda-bali",
-          badge: "Tour Sepeda • Half Day",
-          duration: "Half Day (4 Jam)",
+          id: "tsa-pantai-bali",
           title: "Sepeda Pantai Bali",
-          location: "Sanur – Mertasari, Bali",
+          location: "Sanur – Nusa Dua, Bali",
+          duration: "Half Day (4–5 Jam)",
           price: 250000,
-          priceDisplay: "IDR 250.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1770121696568-c1bc1b30ad42?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Gowes santai menyusuri jalur khusus sepeda di tepi Pantai Sanur dan Pantai Mertasari dengan semilir angin laut pagi.",
+          image: "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Gowes pagi menyusuri jalur pedestrian tepi laut Sanur sambil menikmati sunrise Bali.",
+          description: "Rute datar ramah pemula di tepi pantai berpasir putih dengan pit-stop kelapa muda segar dan foto tepi laut.",
           itinerary: [
-            "06.30 WITA — Berkumpul di titik start Pantai Matahari Terbit, pembagian sepeda & helm",
-            "07.00 WITA — Mulai gowes santai menyusuri boardwalk Pantai Sanur",
-            "08.30 WITA — Istirahat minum kelapa muda di Pantai Mertasari & sesi foto",
-            "10.00 WITA — Kembali ke titik finish & acara selesai"
+            "06.00: Kumpul & fitting sepeda + helm di Pantai Mertasari Sanur.",
+            "06.30–10.00: Bersepeda santai pesisir, foto spot perahu jukung & istirahat santai."
           ],
-          includes: [
-            "Sewa sepeda city/MTB terawat + helm pengaman",
-            "Air mineral & 1x kelapa muda segar",
-            "Pemandu sepeda lokal & dokumentasi foto"
-          ],
-          excludes: [
-            "Transportasi dari hotel ke titik start",
-            "Makan siang pribadi",
-            "Asuransi pribadi"
-          ]
+          included: ["Unit sepeda terawat + helm", "Air mineral & refreshment", "Road captain & dokumentasi"],
+          excluded: ["Transportasi hotel luar Sanur", "Pengeluaran pribadi"]
         },
         {
-          id: "sa-hutan-pinus-jogja",
-          badge: "Tour Sepeda • Half Day",
-          duration: "Half Day (4–5 Jam)",
+          id: "tsa-pinus-jogja",
           title: "Sepeda Hutan Pinus Jogja",
           location: "Mangunan – Imogiri, DIY",
-          price: 250000,
-          priceDisplay: "IDR 250.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1785711922027-564ddf74a283?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Rute sejuk melewati rimbunnya Hutan Pinus Mangunan, jalan pedesaan Imogiri, dan spot foto perbukitan Yogyakarta.",
-          itinerary: [
-            "06.30 WIB — Meeting point area Imogiri / Mangunan, fitting sepeda & briefing keselamatan",
-            "07.00 WIB — Gowes menyusuri jalur teduh Hutan Pinus & desa wisata",
-            "09.00 WIB — Rehat sarapan jajanan pasar tradisional & kopi lokal",
-            "11.00 WIB — Finish & pengembalian sepeda"
-          ],
-          includes: [
-            "Sepeda MTB + helm & perlengkapan keselamatan",
-            "Tiket masuk kawasan wisata Hutan Pinus",
-            "Snack tradisional, teh/kopi & air mineral",
-            "Road captain & tim dokumentasi"
-          ],
-          excludes: [
-            "Antar jemput luar area Jogja",
-            "Makan siang tambahan",
-            "Pengeluaran pribadi"
-          ]
-        },
-        {
-          id: "sa-desa-ubud",
-          badge: "Tour Sepeda • Half Day",
           duration: "Half Day (5 Jam)",
+          price: 250000,
+          image: "https://images.unsplash.com/photo-1544191696-102dbdaeeaa0?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Udara segar pegunungan Imogiri & jalur rindang Hutan Pinus Mangunan hingga persawahan.",
+          description: "Trek gowes sejuk melewati kebun buah Mangunan, hutan pinus asri, dan kuliner pedesaan Yogyakarta.",
+          itinerary: [
+            "06.30: Briefing di titik kumpul Imogiri.",
+            "07.00–11.30: Jelajah jalur pinus, spot foto lembah Oya & wedang uwuh hangat."
+          ],
+          included: ["Sepeda MTB + helm keselamatan", "Minuman hangat & air mineral", "Marshal & fotografer"],
+          excluded: ["Sarapan sebelum berangkat", "Sewa kamera khusus"]
+        },
+        {
+          id: "tsa-desa-ubud",
           title: "Sepeda Desa Ubud",
-          location: "Ubud – Tegallalang, Bali",
+          location: "Ubud & Tegalalang, Bali",
+          duration: "Half Day (5 Jam)",
           price: 300000,
-          priceDisplay: "IDR 300.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1559628233-100c798642d4?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Menjelajahi terasering sawah hijau Tegallalang Ubud, pura desa, dan suasana pedesaan Bali yang tenang di jalur menurun yang nyaman.",
+          image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Lintasi terasering sawah Ubud, pura desa tradisional & jalanan sepi penuh nuansa alami.",
+          description: "Mayoritas rute menurun santai dari Kintamani/Tegalalang menyusuri budaya asli pedesaan Bali.",
           itinerary: [
-            "07.30 WITA — Briefing di area Tegallalang & pembagian sepeda",
-            "08.00 WITA — Gowes melewati terasering sawah & perkampungan seniman Ubud",
-            "10.00 WITA — Kunjungan rumah adat Bali & coffee break",
-            "12.00 WITA — Makan siang menu lokal & trip selesai"
+            "07.30: Persiapan unit sepeda & briefing keselamatan.",
+            "08.00–12.30: Gowes melintasi sawah subak, perkebunan kopi & rumah adat Bali."
           ],
-          includes: [
-            "Sepeda MTB terawat & helm",
-            "Makan siang 1x + air mineral",
-            "Tiket masuk desa wisata & guide lokal",
-            "Dokumentasi foto"
-          ],
-          excludes: [
-            "Shuttle dari luar area Ubud",
-            "Minuman tambahan di restoran",
-            "Tipping guide"
-          ]
+          included: ["Sepeda + helm + air mineral", "Kopi/teh lokal & snack pagi", "Pemandu lokal ramah"],
+          excluded: ["Makan siang restoran", "Asuransi tambahan"]
         },
         {
-          id: "sa-pantai-lombok",
-          badge: "Tour Sepeda • Half Day",
-          duration: "Half Day (4–5 Jam)",
+          id: "tsa-pantai-lombok",
           title: "Sepeda Pantai Lombok",
-          location: "Gili Trawangan / Senggigi, Lombok",
-          price: 300000,
-          priceDisplay: "IDR 300.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1640194452099-1692f130a33b?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Bersepeda santai bebas polusi keliling garis pantai berpasir putih dengan spot ayunan pantai dan panorama tropis Lombok.",
-          itinerary: [
-            "07.00 WITA — Pengambilan sepeda di titik kumpul pelabuhan/pantai",
-            "07.30 WITA — Gowes mengelilingi pesisir pantai timur hingga pantai barat",
-            "09.30 WITA — Berhenti di spot sunset/ayunan pantai untuk berfoto & bersantai",
-            "11.30 WITA — Kembali ke titik awal & selesai"
-          ],
-          includes: [
-            "Sewa sepeda pantai + keranjang & kunci",
-            "Air mineral & buah segar",
-            "Pemandu lokal & dokumentasi"
-          ],
-          excludes: [
-            "Tiket fast boat / penyeberangan pulau",
-            "Sewa alat snorkeling",
-            "Makan siang pribadi"
-          ]
-        },
-        {
-          id: "sa-pegunungan-dieng",
-          badge: "Tour Sepeda • Half Day",
+          location: "Senggigi – Kuta Lombok",
           duration: "Half Day (4–5 Jam)",
-          title: "Sepeda Pegunungan Dieng",
-          location: "Dataran Tinggi Dieng, Wonosobo",
-          price: 275000,
-          priceDisplay: "IDR 275.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1779990904164-91251947b8d0?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Sensasi bersepeda di ketinggian 2.000 mdpl melewati kebun kentang berundak, Telaga Cebong, dan kawasan candi berkabut.",
+          price: 300000,
+          image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Nikmati angin laut jalur pesisir Lombok dengan pemandangan teluk & bukit hijau menawan.",
+          description: "Perjalanan santai bersepeda sepanjang pantai berpasir bersih dengan banyak spot foto estetik.",
           itinerary: [
-            "07.00 WIB — Berkumpul di Dieng Kulon, pengecekan rem & perlengkapan sepeda",
-            "07.30 WIB — Rute gowes sejuk mengitari Telaga Cebong – Kompleks Candi Arjuna",
-            "09.30 WIB — Istirahat menikmati teh hangat & tempe kemul khas Dieng",
-            "11.30 WIB — Finish di titik kumpul"
+            "06.30: Fitting sepeda di area pantai.",
+            "07.00–11.00: Bersepeda pesisir, berhenti di tanjung foto & minum es kelapa."
           ],
-          includes: [
-            "Sepeda MTB suspensi depan + helm",
-            "Snack hangat tempe kemul + teh/kopi",
-            "Guide rute pegunungan & dokumentasi"
-          ],
-          excludes: [
-            "Jaket & sarung tangan pribadi",
-            "Tiket masuk objek wisata tambahan",
-            "Transportasi luar Dieng"
-          ]
+          included: ["Sepeda & helm", "Pemandu + dokumentasi foto", "Air mineral & kelapa muda"],
+          excluded: ["Makan siang", "Pengeluaran pribadi"]
         },
         {
-          id: "sa-kota-semarang",
-          badge: "Tour Sepeda • Half Day",
-          duration: "Half Day (3–4 Jam)",
-          title: "Sepeda Keliling Kota Semarang",
-          location: "Kota Lama – Lawang Sewu, Semarang",
-          price: 200000,
-          priceDisplay: "IDR 200.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1789207100073-67bd6961c19e?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "City cycling santai mengunjungi bangunan heritage Kota Lama, Gereja Blenduk, Lawang Sewu, dan berhenti mencicipi lumpia legendaris.",
+          id: "tsa-pegunungan-dieng",
+          title: "Sepeda Pegunungan Dieng",
+          location: "Dieng, Wonosobo",
+          duration: "Half Day (5 Jam)",
+          price: 275000,
+          image: "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Gowes menembus kabut pagi pegunungan Dieng dengan view terasering sayur & candi kuno.",
+          description: "Cocok bagi pencinta hawa dingin dan rute perbukitan ringan dengan pemandangan lembah hijau.",
           itinerary: [
-            "06.30 WIB — Berkumpul di Taman Srigunting Kota Lama, pembagian sepeda",
-            "07.00 WIB — Gowes menyusuri gedung kolonial Kota Lama & Tugu Muda",
-            "08.30 WIB — Stop foto di Lawang Sewu & Sam Poo Kong (area luar)",
-            "09.30 WIB — Kuliner lumpia Semarang & kembali ke Kota Lama"
+            "07.00: Persiapan unit sepeda di kawasan Candi Arjuna.",
+            "07.30–11.30: Rute Telaga Warna, kebun kentang Dieng & desa tertinggi di Jawa."
           ],
-          includes: [
-            "Sepeda lipat/city bike + helm",
-            "1 porsi lumpia Semarang & air mineral",
-            "Pemandu wisata sejarah & dokumentasi"
+          included: ["Sepeda gunung + helm", "Pemandu + tim mekanik ringan", "Minuman hangat & snack"],
+          excluded: ["Tiket objek wisata tambahan", "Sarung tangan pribadi"]
+        },
+        {
+          id: "tsa-kota-semarang",
+          title: "Sepeda Keliling Kota Semarang",
+          location: "Kota Lama Semarang, Jateng",
+          duration: "3–4 Jam",
+          price: 200000,
+          image: "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Heritage cycling keliling Kota Lama Semarang, Lawang Sewu & spot kuliner legendaris.",
+          description: "Tur bersepeda santai pagi atau sore menyusuri arsitektur kolonial klasik dan jajanan khas Semarang.",
+          itinerary: [
+            "06.30: Titik kumpul Taman Srigunting Kota Lama.",
+            "07.00–10.00: Keliling Gereja Blenduk, Lawang Sewu, Tugu Muda & jajan lumpia."
           ],
-          excludes: [
-            "Tiket masuk bagian dalam Lawang Sewu / Sam Poo Kong",
-            "Transportasi ke Kota Lama",
-            "Belanja oleh-oleh pribadi"
-          ]
+          included: ["Sepeda lipat/city bike + helm", "Guide cerita sejarah", "Air mineral & foto dokumentasi"],
+          excluded: ["Belanja kuliner pribadi", "Parkir kendaraan peserta"]
         }
       ]
     },
 
     "foto-dokumentasi": {
+      slug: "foto-dokumentasi",
       title: "Paket Foto Dokumentasi",
       description:
-        "Abadikan setiap momen liburan, pendakian, hingga sesi prewedding alam bersama tim fotografer & pilot drone profesional ABR Tour.",
-      heroImage: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1200&q=80",
+        "Abadikan setiap momen liburan, keluarga, maupun sesi prewedding alam dengan fotografer, videografer & pilot drone berpengalaman.",
+      heroImage:
+        "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1600&q=85",
       products: [
         {
           id: "fd-reguler",
-          badge: "Dokumentasi • 1 Hari",
-          duration: "1 Hari Trip (Maks. 6 Jam)",
           title: "Paket Foto Trip Reguler",
-          location: "Jawa Tengah, DIY & Jawa Timur",
+          location: "Semua Destinasi Wisata",
+          duration: "1 Hari Trip",
           price: 300000,
-          priceDisplay: "IDR 300.000",
-          unit: "/ sesi",
-          image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Layanan fotografer khusus yang mengikuti trip Anda dengan hasil puluhan foto jernih siap unggah ke media sosial.",
+          image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Fotografer khusus selama trip, ratusan file asli & 30+ foto editing tone warna pilihan.",
+          description: "Cocok bagi peserta open trip atau rombongan kecil yang ingin hasil foto rapi di tiap spot wisata.",
           itinerary: [
-            "Persiapan & diskusi konsep gaya foto sebelum trip dimulai",
-            "Pendampingan foto candid & pose di 3–4 spot utama destinasi",
-            "Kurasi & color grading dasar maksimal 2x24 jam setelah trip",
-            "Pengiriman seluruh file via Google Drive"
+            "Sesi pagi–sore mengikuti rute perjalanan wisata.",
+            "Pengiriman preview cepat H+1 & seluruh file via Google Drive."
           ],
-          includes: [
-            "1 Fotografer profesional + kamera mirrorless",
-            "Minimum 40 foto edit color grading",
-            "Semua file foto asli via Google Drive"
-          ],
-          excludes: [
-            "Tiket masuk & transportasi fotografer (jika di luar area lokal)",
-            "Cetak album fisik",
-            "Video & drone"
-          ]
+          included: ["Fotografer + kamera mirrorless", "Semua file mentah JPEG", "30 foto color grading"],
+          excluded: ["Tiket masuk fotografer bila di luar area", "Cetak album fisik"]
         },
         {
           id: "fd-foto-video",
-          badge: "Dokumentasi • 1 Hari",
-          duration: "Full Day Trip",
           title: "Paket Foto + Video",
-          location: "Seluruh Destinasi Pilihan",
+          location: "Solo, Jogja, Bromo & Sekitarnya",
+          duration: "1 Hari Trip",
           price: 500000,
-          priceDisplay: "IDR 500.000",
-          unit: "/ sesi",
-          image: "https://images.unsplash.com/photo-1597236526846-b3783d0a5c93?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Paket lengkap foto estetik ditambah 1 video reel cinematic berdurasi 60 detik dengan musik dan transisi rapi.",
+          image: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Dokumentasi foto lengkap ditambah video recap/reel estetik 60–90 detik siap upload.",
+          description: "Solusi favorit untuk liburan sahabat, komunitas, maupun outing kantor dengan output foto + reels sinematik.",
           itinerary: [
-            "Briefing konsep konten Instagram Reels / TikTok sebelum berangkat",
-            "Pengambilan foto & klip video stabil selama perjalanan",
-            "Proses editing foto dan video highlight maksimal 3 hari kerja",
-            "Pengiriman link Google Drive resolusi penuh"
+            "Pengambilan gambar foto & video terarah di 3–5 spot terbaik.",
+            "Editing video reel dengan musik + foto terbaik dikirim via cloud."
           ],
-          includes: [
-            "Fotografer + videografer dengan gimbal stabilizer",
-            "60+ foto edit & 1 video cinematic reel (60 detik)",
-            "Backup file Google Drive selama 30 hari"
-          ],
-          excludes: [
-            "Penggunaan drone aerial",
-            "Akomodasi kru jika trip menginap",
-            "Tiket masuk wisata kru"
-          ]
+          included: ["Foto tak terbatas + 40 foto edit", "1 video highlight 60–90 detik", "Pengarah pose natural"],
+          excluded: ["Akomodasi luar kota kru", "Request revisi > 2 kali"]
         },
         {
           id: "fd-foto-drone",
-          badge: "Dokumentasi • Aerial",
-          duration: "Full Day Trip",
           title: "Paket Foto + Drone",
-          location: "Gunung, Pantai & Pulau",
+          location: "Pantai, Gunung & Lautan Pasir",
+          duration: "1 Hari / Sesi Trip",
           price: 750000,
-          priceDisplay: "IDR 750.000",
-          unit: "/ sesi",
-          image: "https://images.unsplash.com/photo-1551008475-4533d141425b?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Tangkap sudut pandang spektakuler dari udara untuk trip gunung, savana, atau pantai menggunakan drone 4K.",
+          image: "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Ambil sudut pandang epik dari udara dengan pilot drone berlisensi & foto kamera darat.",
+          description: "Menghasilkan cuplikan udara sinematik dari puncak bukit, garis pantai, maupun jeep melintas padang pasir.",
           itinerary: [
-            "Pengecekan titik terbang aman & regulasi area destinasi",
-            "Pengambilan foto darat + 3 sesi terbang drone di spot terbaik",
-            "Editing foto aerial, foto darat & 1 video highlight 4K",
-            "Pengiriman seluruh raw & hasil edit via Google Drive"
+            "Pengecekan zona terbang aman & cuaca sebelum take-off.",
+            "Rekaman 3–4 baterai drone 4K + sesi foto kamera darat."
           ],
-          includes: [
-            "Pilot drone + kamera mirrorless darat",
-            "Rekaman drone hingga 4K & 50+ foto edit",
-            "1 video kompilasi highlight perjalanan"
-          ],
-          excludes: [
-            "Izin khusus area terlarang terbang (no-fly zone)",
-            "Transportasi & penginapan kru luar kota",
-            "Tambahan baterai ekstra di luar 3 baterai"
-          ]
+          included: ["Pilot + unit Drone 4K", "Kamera darat + 40 foto edit", "1 video highlight gabungan udara & darat"],
+          excluded: ["Izin terbang area khusus berbayar", "Pengeluaran pribadi"]
         },
         {
-          id: "fd-prewedding-alam",
-          badge: "Dokumentasi • Spesial",
-          duration: "1 Hari Penuh (Sunrise – Sunset)",
+          id: "fd-prewedding",
           title: "Paket Prewedding Alam",
-          location: "Bromo, Dieng, Merbabu, atau Bali",
+          location: "Bromo / Dieng / Jogja / Bali",
+          duration: "Full Day (8 Jam)",
           price: 1500000,
-          priceDisplay: "IDR 1.500.000",
-          unit: "/ pasangan",
-          image: "https://images.unsplash.com/photo-1769540209342-34d08f98a3b4?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Sesi foto prewedding romantis berlatar pegunungan berkabut, savana, atau puncak bukit saat golden hour lengkap dengan arahan gaya.",
+          image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Konsep prewedding outdoor berlatar gunung, sabana, atau pantai eksotis oleh tim profesional.",
+          description: "Sesi foto eksklusif dua konsep outfit dengan pengarahan pose elegan dan hasil editing halus siap cetak.",
           itinerary: [
-            "Konsultasi moodboard, pilihan kostum & lokasi terbaik (H-7)",
-            "Sesi pemotretan sunrise di lokasi utama",
-            "Perpindahan ke lokasi kedua hingga sesi golden hour sore",
-            "Seleksi, retouching detail & pengiriman hasil maksimal 7 hari"
+            "Konsultasi moodboard & waktu golden hour.",
+            "Sesi foto 2 lokasi ikonik dari pagi hingga sore."
           ],
-          includes: [
-            "2 kru (Fotografer utama + Asisten pengarah gaya)",
-            "80 foto retouching detail + semua file pilihan",
-            "1 video teaser prewedding berdurasi 45–60 detik"
-          ],
-          excludes: [
-            "Busana & MUA (Make Up Artist)",
-            "Tiket masuk / izin lokasi prewedding komersial",
-            "Transportasi & akomodasi pasangan serta kru"
-          ]
+          included: ["2 fotografer & asisten", "80 foto retouch siap cetak", "1 video teaser pendek"],
+          excluded: ["Busana, MUA & biaya sewa lokasi", "Transportasi tim luar kota"]
         },
         {
-          id: "fd-private-trip",
-          badge: "Dokumentasi • Multi-Hari",
-          duration: "Hingga 2 Hari 1 Malam",
+          id: "fd-private-doc",
           title: "Paket Dokumentasi Private Trip",
           location: "Seluruh Indonesia",
+          duration: "2 Hari 1 Malam",
           price: 1000000,
-          priceDisplay: "IDR 1.000.000",
-          unit: "/ grup",
-          image: "https://images.unsplash.com/photo-1770564512491-e88eb93d48a3?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Satu tim dokumentasi khusus menemani rombongan keluarga, sahabat, atau kantor selama 2 hari trip tanpa harus repot memotret sendiri.",
+          image: "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Kru foto & video mendampingi penuh perjalanan private trip grup/keluarga selama 2 hari.",
+          description: "Prioritas dokumentasi khusus grup Anda tanpa tercampur peserta lain, termasuk preview cepat H+1.",
           itinerary: [
-            "Hari 1 — Liputan keberangkatan, aktivitas siang & makan malam bersama",
-            "Hari 2 — Liputan sunrise, aktivitas wisata hari kedua hingga kepulangan",
-            "Pasca Trip — Editing 100+ foto & 1 video aftermovie 2 menit"
+            "Hari 1: Liputan keberangkatan hingga aktivitas sore & malam.",
+            "Hari 2: Sesi sunrise hingga kepulangan."
           ],
-          includes: [
-            "1 Fotografer/Videografer eksklusif untuk rombongan Anda",
-            "100+ foto edit + 1 video aftermovie",
-            "Prioritas pengiriman foto cepat (preview H+1)"
-          ],
-          excludes: [
-            "Konsumsi & penginapan kru selama private trip",
-            "Tiket masuk lokasi wisata kru",
-            "Cetak photobook"
-          ]
+          included: ["1 Fotografer/Videografer dedicated", "Prioritas pengiriman foto cepat (preview H+1)", "1 video aftermovie 2 menit"],
+          excluded: ["Tiket pesawat/kapal kru bila luar Jawa", "Konsumsi pribadi"]
         },
         {
-          id: "fd-foto-keluarga",
-          badge: "Dokumentasi • Keluarga",
-          duration: "Half Day (4 Jam)",
+          id: "fd-keluarga",
           title: "Paket Foto Keluarga",
-          location: "Solo, Jogja, Dieng & Sekitarnya",
+          location: "Solo, Jogja & Lokasi Wisata",
+          duration: "Half Day (4 Jam)",
           price: 450000,
-          priceDisplay: "IDR 450.000",
-          unit: "/ keluarga",
-          image: "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Sesi foto hangat dan santai untuk keluarga besar maupun kecil di taman alam, candi, atau penginapan wisata.",
+          image: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Abadikan kebersamaan keluarga tercinta secara natural selama piknik atau staycation.",
+          description: "Sesi santai ramah anak dan lansia tanpa pose kaku, cocok untuk liburan keluarga besar.",
           itinerary: [
-            "Persiapan di lokasi pilihan & pengarahan pose santai ramah anak",
-            "Sesi foto formasi keluarga besar, pasangan & momen candid (3 jam)",
-            "Editing warna cerah & natural maksimal 3 hari kerja"
+            "Pertemuan di lokasi vila, restoran, atau taman wisata.",
+            "Sesi potret keluarga utuh, candid anak & foto per kelompok kecil."
           ],
-          includes: [
-            "1 Fotografer sabar & ramah keluarga",
-            "50+ foto edit resolusi tinggi siap cetak",
-            "2 buah foto cetak ukuran 10R berbingkai"
-          ],
-          excludes: [
-            "Tiket masuk objek wisata",
-            "Ongkos kirim cetak bingkai luar kota",
-            "Kostum & properti khusus"
-          ]
+          included: ["Fotografer profesional 4 jam", "Seluruh file JPEG rapi", "35 foto pilihan hasil editing"],
+          excluded: ["Tiket masuk lokasi", "Bingkai atau cetak foto besar"]
         }
       ]
     },
 
     "budaya-kuliner": {
+      slug: "budaya-kuliner",
       title: "Paket Budaya & Kuliner",
       description:
-        "Perpaduan wisata budaya Nusantara, situs sejarah ikonik, pantai eksotis, serta pengalaman mencicipi kuliner autentik dari Bali hingga Raja Ampat.",
-      heroImage: "https://images.unsplash.com/photo-1576233475048-55f08b53a8bd?auto=format&fit=crop&w=1200&q=80",
+        "Eksplorasi kekayaan budaya lokal, desa adat, warisan sejarah Nusantara, serta sajian kuliner autentik khas tiap daerah.",
+      heroImage:
+        "https://images.unsplash.com/photo-1754617438035-712ddf5500ef?auto=format&fit=crop&w=1600&q=85",
       products: [
         {
-          id: "bk-bali-penida",
-          badge: "Budaya & Kuliner • 3H2M",
-          duration: "3 Hari 2 Malam",
+          id: "bk-bali-nusa-penida",
           title: "Bali & Nusa Penida",
-          location: "Bali & Nusa Penida",
+          location: "Bali, Indonesia",
+          duration: "3 Hari 2 Malam",
           price: 1250000,
-          priceDisplay: "IDR 1.250.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1560103104-4623c14a473b?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Menikmati pesona budaya desa adat Bali, kuliner khas ayam betutu & sate lilit, serta panorama tebing Nusa Penida.",
+          image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Nikmati budaya pura Bali, tari tradisional, kuliner ayam betutu & keindahan Nusa Penida.",
+          description: "Perpaduan lengkap tradisi Bali, kuliner khas Gianyar & Ubud, dan pesona alam Nusa Penida.",
           itinerary: [
-            "Hari 1 — Penjemputan Bali, wisata budaya Ubud / Desa Pinggan & makan malam khas Bali",
-            "Hari 2 — Fast boat ke Nusa Penida: Diamond Beach, Atuh Beach & Kelingking Beach",
-            "Hari 3 — Wisata belanja oleh-oleh Pie Susu & Krisna, lalu pengantaran pulang"
+            "Hari 1: Tanah Lot, kuliner Jimbaran & hotel Kuta.",
+            "Hari 2: Fast boat ke Nusa Penida (Kelingking, Broken Beach, Crystal Bay).",
+            "Hari 3: Desa seni Ubud & kuliner babi/ayam betutu."
           ],
-          includes: [
-            "Fast boat PP Sanur – Nusa Penida & transport AC",
-            "Hotel 2 malam + sarapan pagi",
-            "Tiket masuk seluruh objek wisata sesuai jadwal",
-            "Driver merangkap guide & dokumentasi"
-          ],
-          excludes: [
-            "Tiket pesawat PP ke Bali",
-            "Makan siang & makan malam pribadi",
-            "Pengeluaran pribadi"
-          ]
+          included: ["Hotel 2 malam", "Fast boat Nusa Penida PP", "Transportasi AC + driver lokal", "Dokumentasi"],
+          excluded: ["Tiket pesawat PP", "Makan di luar jadwal"]
         },
         {
           id: "bk-labuan-bajo",
-          badge: "Budaya & Alam • 3H2M",
-          duration: "3 Hari 2 Malam (Sailing Phinisi)",
           title: "Labuan Bajo & Pulau Padar",
-          location: "Nusa Tenggara Timur",
+          location: "NTT, Indonesia",
+          duration: "3 Hari 2 Malam",
           price: 2500000,
-          priceDisplay: "IDR 2.500.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1657788405193-c2039edaad6b?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Berlayar menyusuri gugusan Kepulauan Komodo, mencicipi sajian laut segar di kapal Phinisi, mengunjungi Pulau Padar & Kampung Komodo.",
+          image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Sailing Phinisi, tradisi masyarakat pesisir Bajo, kuliner laut segar & Pulau Padar.",
+          description: "Jelajahi harmoni kehidupan bahari Flores dengan kapal Phinisi nyaman lengkap dengan kuliner laut hangat.",
           itinerary: [
-            "Hari 1 — Penjemputan Labuan Bajo, Pulau Kelor, snorkeling Manjarite & sunset Pulau Kalong",
-            "Hari 2 — Sunrise Pulau Padar, Pink Beach, Taman Nasional Komodo & Manta Point",
-            "Hari 3 — Snorkeling Pulau Kanawa, wisata kuliner kopi Flores & oleh-oleh Labuan Bajo"
+            "Hari 1: Pulau Kelor, Manjarite & sunset Pulau Kalong.",
+            "Hari 2: Pulau Padar, Pink Beach, Komodo & Manta Point.",
+            "Hari 3: Pulau Kanawa & kuliner khas Flores di Kampung Ujung."
           ],
-          includes: [
-            "Kapal Phinisi AC 3H2M & makan 7x di kapal",
-            "Alat snorkeling, pelampung & sekoci",
-            "Dokumentasi drone, foto & underwater"
-          ],
-          excludes: [
-            "Tiket pesawat ke Bandara Komodo (LBJ)",
-            "Tiket masuk TN Komodo & ranger fee",
-            "Kebutuhan pribadi"
-          ]
+          included: ["Kapal Phinisi kabin AC 3H2M", "Makan 7x di kapal", "Alat snorkeling", "Foto + Drone"],
+          excluded: ["Tiket pesawat", "Tiket masuk TN Komodo"]
         },
         {
-          id: "bk-budaya-yogyakarta",
-          badge: "Budaya & Kuliner • 2H1M",
-          duration: "2 Hari 1 Malam",
+          id: "bk-budaya-jogja",
           title: "Wisata Budaya Yogyakarta",
-          location: "Yogyakarta & Magelang",
+          location: "Yogyakarta, DIY",
+          duration: "2 Hari 1 Malam",
           price: 600000,
-          priceDisplay: "IDR 600.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1584810359583-96fc3448beaa?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Menyelami sejarah Mataram di Keraton Yogyakarta, Candi Borobudur, Candi Prambanan, hingga kuliner Gudeg & Malioboro.",
+          image: "https://images.unsplash.com/photo-1584810359583-96fc3448beaa?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Kunjungi Keraton Yogyakarta, Candi Prambanan, Tamansari, workshop batik & kuliner gudeg.",
+          description: "Menelusuri sejarah Mataram, melihat pertunjukan budaya sore, dan mencicipi gudeg malam khas Jogja.",
           itinerary: [
-            "Hari 1 — Sunrise Borobudur, wisata Keraton Yogyakarta, Taman Sari & makan siang Gudeg khas Jogja",
-            "Hari 1 Malam — Jalan santai menikmati suasana malam Malioboro & Angkringan Kopi Joss",
-            "Hari 2 — Kunjungan Candi Prambanan & Candi Sewu, belanja Bakpia Pathok & pulang"
+            "Hari 1: Keraton Jogja, Tamansari, belajar membatik & Malioboro malam.",
+            "Hari 2: Candi Prambanan, Tebing Breksi & wisata kuliner khas Jogja."
           ],
-          includes: [
-            "Transportasi AC PP & driver ramah",
-            "Hotel strategis dekat pusat kota 1 malam + sarapan",
-            "Tiket masuk Borobudur, Keraton, Taman Sari & Prambanan",
-            "1x makan siang Gudeg & dokumentasi"
-          ],
-          excludes: [
-            "Tiket naik ke puncak stupa Borobudur (opsional)",
-            "Makan malam & belanja oleh-oleh pribadi",
-            "Transportasi menuju Yogyakarta"
-          ]
+          included: ["Hotel bintang 2/3 1 malam", "Transportasi wisata ber-AC", "Tiket masuk situs budaya", "Pemandu ramah"],
+          excluded: ["Belanja batik/oleh-oleh", "Makan malam opsional"]
         },
         {
           id: "bk-kuliner-lombok",
-          badge: "Budaya & Kuliner • 2H1M",
-          duration: "2 Hari 1 Malam",
           title: "Wisata Kuliner Lombok",
-          location: "Mataram – Sade – Senggigi",
+          location: "Mataram & Lombok Tengah",
+          duration: "2 Hari 1 Malam",
           price: 450000,
-          priceDisplay: "IDR 450.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1645696301019-35adcc18fc21?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Perjalanan rasa mencicipi Sate Rembiga, Ayam Taliwang asli, Plecing Kangkung, Nasi Balap Puyung sambil mengenal budaya Desa Sasak Sade.",
+          image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Cicipi Ayam Taliwang asli, Plecing Kangkung, Sate Rembiga & kunjungi Desa Tenun Sukarara.",
+          description: "Wisata cita rasa pedas gurih khas Pulau Lombok sekaligus belajar menenun kain songket Sasak.",
           itinerary: [
-            "Hari 1 — Kunjungan Desa Adat Sade & Sukarara (tenun songket), makan siang Nasi Balap Puyung",
-            "Hari 1 Malam — Makan malam Ayam Taliwang & Plecing Kangkung di Mataram",
-            "Hari 2 — Sarapan Sate Rembiga, wisata pantai Senggigi & belanja oleh-oleh madu Sumbawa"
+            "Hari 1: Desa Tenun Sukarara, Desa Sade & santap Ayam Taliwang asli.",
+            "Hari 2: Sate Rembiga pagi, Pantai Tanjung Aan & belanja jajanan dodol rumput laut."
           ],
-          includes: [
-            "Transportasi AC selama tur + pemandu lokal",
-            "Penginapan 1 malam + sarapan",
-            "3x sesi kuliner khas Lombok (Puyung, Taliwang, Rembiga)",
-            "Tiket masuk Desa Sade & dokumentasi"
-          ],
-          excludes: [
-            "Tiket pesawat ke Lombok",
-            "Pembelian kain tenun / oleh-oleh",
-            "Menu tambahan di luar paket"
-          ]
+          included: ["Transportasi AC selama tur", "Guide lokal", "2x sesi kuliner utama Ayam Taliwang & Sate Rembiga"],
+          excluded: ["Penginapan/hotel bila paket non-hotel", "Tiket pesawat"]
         },
         {
-          id: "bk-budaya-kuliner-bandung",
-          badge: "Budaya & Kuliner • 2H1M",
-          duration: "2 Hari 1 Malam",
+          id: "bk-bandung",
           title: "Wisata Budaya + Kuliner Bandung",
-          location: "Braga – Lembang – Ciwidey",
+          location: "Bandung & Lembang, Jabar",
+          duration: "2 Hari 1 Malam",
           price: 500000,
-          priceDisplay: "IDR 500.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1657710042080-d156107950c0?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Eksplorasi perkebunan teh pegunungan Bandung, sejarah Jalan Braga, Saung Angklung Udjo, serta berburu batagor, siomay, dan kuliner Sunda.",
+          image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Saung Angklung Udjo, Braga heritage, kuliner batagor, surabi & kopi klasik Bandung.",
+          description: "Tur santai menikmati musik bambu tradisional Sunda dan deretan kuliner ikonik Kota Kembang.",
           itinerary: [
-            "Hari 1 — City tour Jalan Braga, Museum KAA, Gedung Sate & wisata kuliner Batagor Bandung",
-            "Hari 1 Sore — Pertunjukan seni tradisional di Saung Angklung Udjo",
-            "Hari 2 — Wisata udara sejuk perkebunan teh Lembang/Ciwidey & belanja Kartika Sari"
+            "Hari 1: Jalan Braga, Museum Konferensi Asia Afrika & Saung Angklung Udjo.",
+            "Hari 2: Lembang Farmhouse, kuliner Sunda & oleh-oleh Kartika Sari."
           ],
-          includes: [
-            "Transportasi AC nyaman & driver",
-            "Hotel 1 malam di pusat kota Bandung + sarapan",
-            "Tiket masuk Saung Angklung Udjo & voucher kuliner khas",
-            "Tour leader & dokumentasi"
-          ],
-          excludes: [
-            "Tiket kereta / travel menuju Bandung",
-            "Makan di luar voucher paket",
-            "Belanja fashion / oleh-oleh pribadi"
-          ]
+          included: ["Transportasi wisata AC", "Tiket pertunjukan Saung Angklung Udjo", "Hotel 1 malam"],
+          excluded: ["Jajan kuliner tambahan", "Tiket kereta menuju Bandung"]
         },
         {
           id: "bk-raja-ampat",
-          badge: "Budaya & Bahari • 4H3M",
-          duration: "4 Hari 3 Malam",
           title: "Raja Ampat",
           location: "Papua Barat Daya",
+          duration: "4 Hari 3 Malam",
           price: 3500000,
-          priceDisplay: "IDR 3.500.000",
-          unit: "/ orang",
-          image: "https://images.unsplash.com/photo-1703769605297-93464fbf186f?auto=format&fit=crop&w=800&q=80",
-          summary:
-            "Mengunjungi Kampung Wisata Arborek untuk berinteraksi dengan budaya Papua, kuliner papeda & ikan kuah kuning, serta karst Piaynemo.",
+          image: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=900&q=80",
+          shortDesc: "Desa adat Arborek, kearifan lokal Papua, kuliner papeda & gugusan Piaynemo Raja Ampat.",
+          description: "Mengenal keramahan desa wisata Papua dan kekayaan laut timur Indonesia dalam 4 hari tak terlupakan.",
           itinerary: [
-            "Hari 1 — Penjemputan Sorong, penyeberangan kapal cepat ke Waisai & sajian kuliner lokal",
-            "Hari 2 — Piaynemo, Telaga Bintang, Pasir Timbul & interaksi budaya di Kampung Arborek",
-            "Hari 3 — Snorkeling Sawandarek, Friwen Wall & mencicipi hidangan papeda ikan kuah kuning",
-            "Hari 4 — Kembali ke Pelabuhan Sorong & trip selesai"
+            "Hari 1: Sorong menuju Waisai & sambutan desa tepi laut.",
+            "Hari 2: Puncak Piaynemo, Telaga Bintang & Pasir Timbul.",
+            "Hari 3: Interaksi budaya Desa Arborek, snorkeling Yenbuba & santap ikan bakar + papeda.",
+            "Hari 4: Kembali ke Sorong."
           ],
-          includes: [
-            "Kapal cepat PP Sorong – Waisai & speedboat tur",
-            "Homestay tepi pantai 3 malam",
-            "Makan lengkap 3x sehari (termasuk menu khas Papua)",
-            "Alat snorkeling & dokumentasi drone"
-          ],
-          excludes: [
-            "Tiket pesawat PP menuju Bandara Sorong",
-            "PIN / TLJL Konservasi Raja Ampat",
-            "Pengeluaran pribadi"
-          ]
+          included: ["Kapal cepat + Speedboat tur", "Homestay 3 malam", "Makan fullboard khas lokal", "Dokumentasi lengkap"],
+          excluded: ["Tiket pesawat Sorong", "PIN Konservasi Raja Ampat"]
         }
       ]
     }
@@ -1089,6 +760,7 @@ window.ABR.LANDING_DATA = {
     hours: "Setiap Hari • 08.00 – 21.00 WIB",
     mapsUrl: "https://maps.google.com/?q=Ngasinan,Grogol,Sukoharjo,Jawa+Tengah",
     services: [
+      "Customer Service / Bantuan Umum",
       "Open Trip Nusantara",
       "Private Trip Custom",
       "Paket Gunung & Alam",
@@ -1096,6 +768,32 @@ window.ABR.LANDING_DATA = {
       "Paket Foto & Drone Dokumentasi",
       "Wisata Budaya & Kuliner",
       "Rental Mobil + Driver"
+    ],
+    csQuickTopics: [
+      {
+        label: "Jadwal Open Trip",
+        prompt: "Halo CS, saya ingin tanya jadwal keberangkatan Open Trip terdekat.",
+        reply:
+          "Keberangkatan Open Trip Bromo & Dieng tersedia setiap akhir pekan (Sabtu–Minggu), sedangkan Bali, Lombok, Labuan Bajo & Raja Ampat tersedia jadwal mingguan/bulanan. Pilih paket yang Anda incar atau sebutkan tanggal yang diinginkan ya!"
+      },
+      {
+        label: "Cicilan 3x & DP",
+        prompt: "Bagaimana sistem DP dan cicilan 3x di ABR Tour?",
+        reply:
+          "Sistemnya sangat mudah: Anda cukup bayar DP awal untuk mengunci kuota melalui WhatsApp resmi CS (087715903938), lalu sisa pembayaran bisa dicicil 2 kali lagi sebelum H-7 keberangkatan."
+      },
+      {
+        label: "Reschedule / Ubah Jadwal",
+        prompt: "Apakah bisa reschedule jadwal jika berhalangan?",
+        reply:
+          "Bisa! Tim Customer Service kami siap membantu pengajuan reschedule jadwal minimal H-7 sebelum keberangkatan (menyesuaikan ketersediaan kuota tanggal pengganti)."
+      },
+      {
+        label: "Custom Private & Armada",
+        prompt: "Bisa request Private Trip + Sewa Mobil dari Solo/Jogja?",
+        reply:
+          "Tentu bisa! Kami berbasis di Surakarta & Sukoharjo, siap jemput dari Solo, Yogyakarta, Surabaya, atau Malang dengan unit Avanza, Innova Reborn, hingga Hiace Commuter."
+      }
     ]
   },
 

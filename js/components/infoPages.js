@@ -51,10 +51,10 @@ window.ABR = window.ABR || {};
                 Jelajahi Paket Wisata
               </a>
               <a
-                href="${homeHref}#contact-us"
+                href="${window.ABR.getContactUrl ? window.ABR.getContactUrl() : `${homeHref}#contact-us`}"
                 class="px-6 py-3 rounded-lg bg-white/15 hover:bg-white/20 border border-white/25 text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors"
               >
-                Hubungi Kami
+                Hubungi Customer Service
               </a>
             </div>
           </div>
@@ -499,7 +499,7 @@ window.ABR = window.ABR || {};
         <div class="hero-banner relative overflow-hidden pt-48 sm:pt-52 pb-20 bg-brand-navy text-white">
           <img
             src="${data.contactSection.backdropImage}"
-            alt="Hubungi ABR Tour & Travel"
+            alt="Hubungi ABR Tour & Travel Customer Service"
             class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center"
           />
           <div class="absolute inset-0 bg-gradient-to-b from-[#01091C]/70 via-[#01091C]/55 to-[#0B132B]/85"></div>
@@ -507,13 +507,13 @@ window.ABR = window.ABR || {};
             <p class="text-xs font-semibold uppercase tracking-widest text-brand-gold mb-3">
               <a href="${homeHref}" class="hover:underline">Beranda</a>
               <span class="mx-2 text-white/50">/</span>
-              <span class="text-white">Contact Us</span>
+              <span class="text-white">Contact Us &amp; Customer Service</span>
             </p>
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-white mb-4">
-              Hubungi ABR Tour &amp; Travel
+              Hubungi Customer Service ABR Tour
             </h1>
             <p class="text-white/90 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
-              Konsultasi jadwal Open Trip, permintaan Private Trip, sewa mobil + driver, hingga konfirmasi pembayaran langsung ke WhatsApp resmi 087715903938.
+              Layanan Customer Service aktif setiap hari (08.00 – 21.00 WIB) untuk konsultasi jadwal Open Trip, Private Trip, reschedule, sewa mobil + driver, maupun konfirmasi pembayaran di WhatsApp 087715903938.
             </p>
           </div>
         </div>
@@ -522,9 +522,107 @@ window.ABR = window.ABR || {};
     }
 
     const panelMount = document.getElementById("contact-page-mount");
+    if (panelMount && !document.getElementById("customer-service")) {
+      const waCsHref = `https://wa.me/6287715903938?text=${encodeURIComponent(
+        "Halo Customer Service ABR Tour, saya butuh bantuan terkait paket wisata."
+      )}`;
+      const csHub = document.createElement("div");
+      csHub.id = "customer-service";
+      csHub.className = "max-w-6xl mx-auto px-4 sm:px-6 mb-10";
+      csHub.innerHTML = `
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-periwinkle mb-2">
+            Layanan Pelanggan Resmi
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-navy mb-3">
+            Customer Service ABR Tour &amp; Travel
+          </h2>
+          <p class="text-sm text-slate-600">
+            Pilih kanal bantuan Customer Service di bawah ini untuk respon cepat jadwal trip, pembayaran cicilan 3x, reschedule, maupun custom private trip.
+          </p>
+        </div>
+
+        <div id="cs-channels-grid">
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between gap-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50/60 text-emerald-800 border border-emerald-200 mb-3">
+                Live Helpdesk Website
+              </span>
+              <h3 class="font-serif text-xl text-brand-navy mb-2">Live Chat Customer Service</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Tanyakan jadwal keberangkatan, sistem DP/cicilan 3x, atau reschedule langsung dari widget chat di bawah.
+              </p>
+            </div>
+            <button
+              type="button"
+              id="focus-cs-chat-btn"
+              class="w-full py-2.5 px-4 rounded-lg bg-brand-navy hover:bg-brand-orange text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors cursor-pointer"
+            >
+              Mulai Chat Customer Service
+            </button>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between gap-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-brand-orange/15 text-brand-orange mb-3">
+                Fast Response &bull; 08.00 &ndash; 21.00 WIB
+              </span>
+              <h3 class="font-serif text-xl text-brand-navy mb-2">WhatsApp Customer Service</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Terhubung langsung dengan admin CS resmi kami di <strong>087715903938</strong> untuk konfirmasi booking &amp; konsultasi paket.
+              </p>
+            </div>
+            <a
+              href="${waCsHref}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-2.5 px-4 rounded-lg bg-[#25D366] hover:bg-[#1ebe5b] text-brand-navy font-cta text-xs font-bold uppercase tracking-wide text-center transition-colors"
+            >
+              Chat CS 087715903938
+            </a>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between gap-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-brand-periwinkle/15 text-brand-periwinkle mb-3">
+                Kantor Solo &amp; Sukoharjo
+              </span>
+              <h3 class="font-serif text-xl text-brand-navy mb-2">Telepon &amp; Email CS Resmi</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Hubungi <strong>087715903938</strong> atau email <strong>AfdalAbiRaihan7@gmail.com</strong> untuk penawaran corporate &amp; rombongan.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a
+                href="tel:+6287715903938"
+                class="py-2.5 px-3 rounded-lg border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white font-cta text-xs font-bold uppercase tracking-wide text-center transition-colors"
+              >
+                Telepon CS
+              </a>
+              <a
+                href="mailto:AfdalAbiRaihan7@gmail.com"
+                class="py-2.5 px-3 rounded-lg bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-xs font-bold uppercase tracking-wide text-center transition-colors"
+              >
+                Email CS
+              </a>
+            </div>
+          </article>
+        </div>
+      `;
+      panelMount.parentNode.insertBefore(csHub, panelMount);
+    }
+
     if (panelMount && window.ABR.renderContactPanel) {
       window.ABR.renderContactPanel(panelMount, { withBackdrop: false });
     }
+
+    document.getElementById("focus-cs-chat-btn")?.addEventListener("click", () => {
+      const input = document.getElementById("cs-chat-input");
+      if (input) {
+        input.scrollIntoView({ behavior: "smooth", block: "center" });
+        input.focus();
+      }
+    });
 
     const faqMount = document.getElementById("contact-faq-list");
     if (faqMount && data && Array.isArray(data.faqItems)) {

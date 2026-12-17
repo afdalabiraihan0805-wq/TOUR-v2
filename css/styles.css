@@ -375,6 +375,7 @@ button {
 .overflow-y-auto { overflow-y: auto; }
 .fill-current { fill: currentColor; }
 .opacity-0 { opacity: 0; }
+.opacity-80 { opacity: 0.8; }
 .opacity-100 { opacity: 1; }
 .pointer-events-none { pointer-events: none; }
 .cursor-pointer { cursor: pointer; }
@@ -682,6 +683,7 @@ button {
 #kenapa-abr,
 #tim-kami,
 #contact-us,
+#customer-service,
 #app-footer {
   scroll-margin-top: 112px;
 }
@@ -719,7 +721,7 @@ button {
   }
 }
 
-/* Section 6: Tim Kami & Contact Us */
+/* Section 6: Tim Kami, Contact Us & Customer Service */
 #team-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -816,7 +818,82 @@ button {
   box-shadow: 0 0 0 2px rgba(241, 126, 24, 0.25);
 }
 
-/* Category Toolbar, Search, Sort & Subpages (Tentang & Blog) */
+/* Customer Service Widget inside Contact Us */
+.cs-box {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.875rem;
+  overflow: hidden;
+}
+
+.cs-header {
+  background: #0b132b;
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cs-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: #25d366;
+  display: inline-block;
+}
+
+.cs-messages {
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 0.875rem 1rem;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.cs-msg {
+  max-width: 88%;
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.cs-msg--bot {
+  align-self: flex-start;
+  background: #ffffff;
+  color: #191d2a;
+  border: 1px solid #e2e8f0;
+}
+
+.cs-msg--user {
+  align-self: flex-end;
+  background: #0b132b;
+  color: #ffffff;
+}
+
+.cs-quick-btn {
+  padding: 0.35rem 0.65rem;
+  border-radius: 9999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0b132b;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.cs-quick-btn:hover {
+  border-color: var(--brand-orange);
+  background: #fff7ed;
+  color: var(--brand-orange);
+}
+
+/* Category Toolbar, Search, Sort & Subpages */
 .category-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -933,4 +1010,80 @@ button {
 
 .faq-btn:hover {
   background-color: #f8fafc;
+}
+
+/* Navbar Contact Us -> Customer Service Dropdown */
+.nav-dropdown-parent {
+  position: relative;
+}
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 240px;
+  padding-top: 0.5rem;
+  z-index: 60;
+}
+
+.nav-dropdown-parent:hover .nav-dropdown-menu,
+.nav-dropdown-parent:focus-within .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 0.5rem;
+}
+
+.nav-dropdown-item {
+  display: block;
+  padding: 0.65rem 0.95rem;
+  background-color: #0b132b;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.85rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.nav-dropdown-item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-top-left-radius: 0.65rem;
+  border-top-right-radius: 0.65rem;
+}
+
+.nav-dropdown-item:last-child {
+  border-bottom-left-radius: 0.65rem;
+  border-bottom-right-radius: 0.65rem;
+}
+
+.nav-dropdown-item:hover {
+  background-color: var(--brand-orange);
+  color: #ffffff;
+}
+
+#cs-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 1023px) {
+  #cs-channels-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  #cs-channels-grid {
+    grid-template-columns: 1fr;
+  }
 }

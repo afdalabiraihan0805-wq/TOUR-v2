@@ -6,10 +6,9 @@
   <title>ABR Tour &amp; Travel - Open Trip &amp; Private Trip Indonesia</title>
   <meta
     name="description"
-    content="Jelajahi keindahan Indonesia bersama ABR Tour & Travel. Paket Open Trip Bromo, Dieng, Labuan Bajo, Bali, Lombok, dan Raja Ampat."
+    content="Jelajahi keindahan Indonesia bersama ABR Tour & Travel. Tersedia Open Trip, Private Trip, Gunung & Alam, Tour Sepeda Alam, Foto Dokumentasi, serta Budaya & Kuliner."
   />
 
-  <!-- Google Fonts matching ABR Tour design tokens -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -17,10 +16,8 @@
     rel="stylesheet"
   />
 
-  <!-- Local Tailwind-Compatible Stylesheet (zero external CSS blocking) -->
-  <link rel="stylesheet" href="css/styles.css?v=20261202-2" />
+  <link rel="stylesheet" href="css/styles.css?v=20261210-2" />
   <style>
-    /* Inline critical layout fallback */
     *, *::before, *::after { box-sizing: border-box; }
     body { margin: 0; font-family: "DM Sans", system-ui, sans-serif; color: #191d2a; background: #fff; }
     img, svg { display: block; max-width: 100%; }
@@ -37,17 +34,14 @@
   </style>
 </head>
 <body class="bg-white text-brand-ink font-sans antialiased selection:bg-brand-orange selection:text-white">
-  <!-- Fixed Top Shell: Announcement Bar + Main Header -->
   <div id="app-top-shell" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
     <div id="app-announcement"></div>
     <header id="app-header"></header>
   </div>
 
   <main>
-    <!-- HERO SECTION (Modular Vanilla JS Component) -->
     <div id="app-hero"></div>
 
-    <!-- 3. CATEGORY SHOWCASE (QUICK DISCOVER -> PINDAH KE HALAMAN KATEGORI) -->
     <section id="kategori-layanan" class="relative z-20 -mt-20 sm:-mt-28 lg:-mt-32 pb-14">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="bg-white rounded-[32px] sm:rounded-[40px] shadow-[0_15px_70px_-10px_rgba(0,0,0,0.15)] px-6 py-9 sm:px-10 sm:py-11">
@@ -64,10 +58,12 @@
       </div>
     </section>
 
-    <!-- 2. BAGIAN OPEN TRIP (UTAMA - 6 PRODUK) -->
-    <section id="paket-open-trip" class="py-16 sm:py-20 bg-slate-50 scroll-mt-20">
+    <section id="paket-open-trip" class="py-14 sm:py-20 bg-slate-50 scroll-mt-20">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-orange mb-2">
+            Terpopuler &amp; Best Seller
+          </p>
           <h2 class="font-serif text-3xl sm:text-5xl text-brand-navy mb-4">
             Paket Open Trip Pilihan
           </h2>
@@ -81,7 +77,6 @@
       </div>
     </section>
 
-    <!-- 3. SECTION KENAPA PILIH ABR TOUR -->
     <section id="kenapa-abr" class="py-16 sm:py-20 bg-brand-navy text-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="text-center max-w-2xl mx-auto mb-12">
@@ -98,7 +93,6 @@
       </div>
     </section>
 
-    <!-- 5. SECTION TIM KAMI & CONTACT US (SECTION 6) -->
     <section id="tim-kami" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="text-center max-w-2xl mx-auto mb-12">
@@ -127,15 +121,15 @@
   <div id="app-cart-drawer"></div>
   <div id="app-detail-modal"></div>
 
-  <script defer src="js/config.js?v=20261202-2"></script>
-  <script defer src="js/data/landingData.js?v=20261202-2"></script>
-  <script defer src="js/components/announcementBar.js?v=20261202-2"></script>
-  <script defer src="js/components/header.js?v=20261202-2"></script>
-  <script defer src="js/components/hero.js?v=20261202-2"></script>
-  <script defer src="js/components/cartDrawer.js?v=20261202-2"></script>
-  <script defer src="js/components/detailModal.js?v=20261202-2"></script>
-  <script defer src="js/components/landingSections.js?v=20261202-2"></script>
-  <script defer src="js/components/footer.js?v=20261202-2"></script>
-  <script defer src="js/main.js?v=20261202-2"></script>
+  <script defer src="js/config.js?v=20261210-2"></script>
+  <script defer src="js/data/landingData.js?v=20261210-2"></script>
+  <script defer src="js/components/announcementBar.js?v=20261210-2"></script>
+  <script defer src="js/components/header.js?v=20261210-2"></script>
+  <script defer src="js/components/hero.js?v=20261210-2"></script>
+  <script defer src="js/components/cartDrawer.js?v=20261210-2"></script>
+  <script defer src="js/components/detailModal.js?v=20261210-2"></script>
+  <script defer src="js/components/landingSections.js?v=20261210-2"></script>
+  <script defer src="js/components/footer.js?v=20261210-2"></script>
+  <script defer src="js/main.js?v=20261210-2"></script>
 </body>
 </html>

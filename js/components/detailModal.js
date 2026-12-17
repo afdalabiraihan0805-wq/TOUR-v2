@@ -1,299 +1,271 @@
 window.ABR = window.ABR || {};
 
 window.ABR.initDetailModal = function initDetailModal() {
-  const mount = document.getElementById("app-detail-modal");
   const data = window.ABR.LANDING_DATA;
+  const mount = document.getElementById("app-detail-modal");
   if (!mount || !data) return;
 
   const waNumber = data.waCheckoutNumber || "6287715903938";
   const formatIDR = (num) => "IDR " + Number(num || 0).toLocaleString("id-ID");
 
+  const getAllProducts = () => {
+    const list = [...(data.openTrips || [])];
+    if (data.categoryPages) {
+      Object.values(data.categoryPages).forEach((cat) => {
+        if (Array.isArray(cat.products)) list.push(...cat.products);
+      });
+    }
+    return list;
+  };
+
   mount.innerHTML = `
     <div
-      id="trip-detail-modal"
-      class="hidden fixed inset-0 z-[100] bg-black/65 items-center justify-center p-4"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modal-trip-title"
+      id="detail-modal-backdrop"
+      class="hidden fixed inset-0 bg-black/65 z-[110] flex items-center justify-center p-4"
     >
-      <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl text-brand-ink">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-trip-title"
+        class="bg-white text-brand-ink rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl"
+      >
         <div class="relative aspect-[16/9] bg-slate-100">
           <img id="modal-trip-img" src="" alt="" class="w-full h-full object-cover" />
           <button
             type="button"
-            id="modal-trip-close"
+            id="modal-close-btn"
             aria-label="Tutup detail paket"
-            class="absolute top-3 right-3 w-10 h-10 rounded-full bg-black/60 hover:bg-black/80 text-white text-2xl leading-none inline-flex items-center justify-center cursor-pointer"
+            class="absolute top-3 right-3 w-10 h-10 rounded-full bg-black/60 hover:bg-black/80 text-white text-xl flex items-center justify-center cursor-pointer"
           >
             &times;
           </button>
+          <span
+            id="modal-trip-duration"
+            class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-brand-navy/85 text-brand-gold text-xs font-semibold"
+          ></span>
         </div>
 
         <div class="p-6 sm:p-7">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span id="modal-trip-badge" class="inline-block px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orangeHover text-xs font-semibold"></span>
-            <span id="modal-trip-duration" class="text-xs font-semibold text-brand-periwinkle"></span>
-          </div>
+          <p id="modal-trip-location" class="text-xs font-semibold uppercase tracking-wider text-brand-periwinkle mb-1"></p>
+          <h3 id="modal-trip-title" class="font-serif text-2xl sm:text-3xl text-brand-navy mb-2"></h3>
+          <p id="modal-trip-price" class="text-2xl font-bold text-brand-orange mb-4"></p>
+          <p id="modal-trip-desc" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
 
-          <h3 id="modal-trip-title" class="font-serif text-3xl text-brand-navy mb-1"></h3>
-          <p id="modal-trip-price" class="text-2xl font-bold text-brand-orangeHover mb-4"></p>
-          <p id="modal-trip-summary" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
-
-          <div class="mb-5 p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-brand-navy mb-2.5">Itinerary Perjalanan</h4>
+          <div class="mb-5">
+            <h4 class="font-serif text-lg text-brand-navy mb-2">Itinerary Perjalanan</h4>
             <ul id="modal-trip-itinerary" class="space-y-1.5 text-sm text-slate-700"></ul>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
             <div class="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200">
-              <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">Termasuk</h4>
-              <ul id="modal-trip-includes" class="space-y-1.5 text-xs sm:text-sm text-slate-700"></ul>
+              <h4 class="font-semibold text-sm text-emerald-800 mb-2">Termasuk (Include)</h4>
+              <ul id="modal-trip-included" class="space-y-1 text-xs text-slate-700"></ul>
             </div>
             <div class="p-4 rounded-xl bg-red-50/60 border border-red-200">
-              <h4 class="text-xs font-bold uppercase tracking-wider text-red-800 mb-2">Tidak Termasuk</h4>
-              <ul id="modal-trip-excludes" class="space-y-1.5 text-xs sm:text-sm text-slate-700"></ul>
+              <h4 class="font-semibold text-sm text-red-800 mb-2">Tidak Termasuk (Exclude)</h4>
+              <ul id="modal-trip-excluded" class="space-y-1 text-xs text-slate-700"></ul>
             </div>
           </div>
 
-          <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-slate-100 border border-slate-200 mb-5">
-            <div>
-              <span class="block text-xs text-slate-500">Total Estimasi</span>
-              <strong id="modal-total-text" class="text-lg text-brand-navy">IDR 0</strong>
-            </div>
-            <div class="inline-flex items-center gap-3">
-              <span class="text-xs font-semibold text-slate-600">Jumlah Peserta:</span>
-              <div class="inline-flex items-center border border-slate-300 rounded-lg bg-white overflow-hidden">
-                <button
-                  type="button"
-                  id="modal-qty-minus"
-                  aria-label="Kurangi jumlah peserta"
-                  class="w-9 h-9 bg-slate-100 hover:bg-slate-200 text-brand-navy font-bold text-lg cursor-pointer"
-                >&minus;</button>
-                <span id="modal-qty-value" class="px-4 text-sm font-bold text-brand-navy">1</span>
-                <button
-                  type="button"
-                  id="modal-qty-plus"
-                  aria-label="Tambah jumlah peserta"
-                  class="w-9 h-9 bg-slate-100 hover:bg-slate-200 text-brand-navy font-bold text-lg cursor-pointer"
-                >+</button>
+          <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="text-sm font-semibold text-slate-700">Jumlah:</span>
+              <div class="inline-flex items-center border border-slate-300 rounded-lg overflow-hidden">
+                <button type="button" id="modal-qty-dec" class="px-3 py-1.5 font-bold hover:bg-slate-100 cursor-pointer">-</button>
+                <span id="modal-qty-val" class="px-4 py-1.5 text-sm font-bold">1</span>
+                <button type="button" id="modal-qty-inc" class="px-3 py-1.5 font-bold hover:bg-slate-100 cursor-pointer">+</button>
               </div>
             </div>
-          </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button
-              type="button"
-              id="modal-add-cart-btn"
-              class="w-full py-3.5 px-5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-sm font-bold uppercase tracking-wide transition-colors cursor-pointer"
-            >
-              Tambah Keranjang
-            </button>
-            <a
-              id="modal-trip-wa"
-              href="https://wa.me/${waNumber}"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="block w-full text-center py-3.5 px-5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5b] text-brand-navy font-cta text-sm font-bold uppercase tracking-wide transition-colors"
-            >
-              Pesan via WhatsApp
-            </a>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <button
+                type="button"
+                id="modal-add-cart-btn"
+                class="px-5 py-3 rounded-lg bg-brand-navy hover:bg-slate-800 text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors cursor-pointer"
+              >
+                + Tambah Keranjang
+              </button>
+              <a
+                id="modal-wa-btn"
+                href="https://wa.me/${waNumber}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-3 rounded-lg bg-[#25D366] hover:bg-[#1ebe5b] text-brand-navy font-cta text-xs font-bold uppercase tracking-wide text-center transition-colors"
+              >
+                Pesan via WhatsApp
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   `;
 
-  let currentModalTrip = null;
-  let modalQty = 1;
+  const backdrop = document.getElementById("detail-modal-backdrop");
+  const closeBtn = document.getElementById("modal-close-btn");
+  const imgEl = document.getElementById("modal-trip-img");
+  const durEl = document.getElementById("modal-trip-duration");
+  const locEl = document.getElementById("modal-trip-location");
+  const titleEl = document.getElementById("modal-trip-title");
+  const priceEl = document.getElementById("modal-trip-price");
+  const descEl = document.getElementById("modal-trip-desc");
+  const itinEl = document.getElementById("modal-trip-itinerary");
+  const incEl = document.getElementById("modal-trip-included");
+  const excEl = document.getElementById("modal-trip-excluded");
+  const qtyValEl = document.getElementById("modal-qty-val");
+  const modalWaBtn = document.getElementById("modal-wa-btn");
 
-  const modal = document.getElementById("trip-detail-modal");
-  const modalImg = document.getElementById("modal-trip-img");
-  const modalBadge = document.getElementById("modal-trip-badge");
-  const modalDuration = document.getElementById("modal-trip-duration");
-  const modalTitle = document.getElementById("modal-trip-title");
-  const modalPrice = document.getElementById("modal-trip-price");
-  const modalSummary = document.getElementById("modal-trip-summary");
-  const modalItinerary = document.getElementById("modal-trip-itinerary");
-  const modalIncludes = document.getElementById("modal-trip-includes");
-  const modalExcludes = document.getElementById("modal-trip-excludes");
-  const modalQtyMinus = document.getElementById("modal-qty-minus");
-  const modalQtyValue = document.getElementById("modal-qty-value");
-  const modalQtyPlus = document.getElementById("modal-qty-plus");
-  const modalTotalText = document.getElementById("modal-total-text");
-  const modalAddCartBtn = document.getElementById("modal-add-cart-btn");
-  const modalWaBtn = document.getElementById("modal-trip-wa");
-  const closeBtn = document.getElementById("modal-trip-close");
+  let activeProduct = null;
+  let qty = 1;
 
-  const syncModalPriceAndWa = () => {
-    if (!currentModalTrip) return;
-    modalQtyValue.textContent = String(modalQty);
-    const total = currentModalTrip.price * modalQty;
-    modalTotalText.textContent = formatIDR(total);
-
-    const msg = [
-      `Halo ABR Tour, saya ingin pesan paket *${currentModalTrip.title}*`,
-      `Durasi: ${currentModalTrip.duration}`,
-      `Jumlah Peserta: ${modalQty} orang`,
-      `Total Estimasi: ${formatIDR(total)}`
-    ].join("\n");
-    modalWaBtn.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+  const syncModalQty = () => {
+    if (qtyValEl) qtyValEl.textContent = String(qty);
+    if (activeProduct && modalWaBtn) {
+      const subtotal = activeProduct.price * qty;
+      const msg = [
+        "Halo ABR Tour & Travel, saya ingin memesan:",
+        `- Paket: ${activeProduct.title} (${activeProduct.duration})`,
+        `- Jumlah: ${qty} orang`,
+        `- Estimasi Total: ${formatIDR(subtotal)}`
+      ].join("\n");
+      modalWaBtn.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+    }
   };
 
-  const openTripModal = (trip) => {
-    if (!modal || !trip) return;
-    currentModalTrip = trip;
-    modalQty = 1;
+  const openModalById = (id) => {
+    const product = getAllProducts().find((p) => p.id === id);
+    if (!product) return;
+    activeProduct = product;
+    qty = 1;
 
-    modalImg.src = trip.image;
-    modalImg.alt = trip.title;
-    modalBadge.textContent = trip.location;
-    modalDuration.textContent = `Durasi: ${trip.duration}`;
-    modalTitle.textContent = trip.title;
-    modalPrice.textContent = `${trip.priceDisplay} ${trip.unit}`;
-    modalSummary.textContent = trip.summary;
+    if (imgEl) {
+      imgEl.src = product.image;
+      imgEl.alt = product.title;
+    }
+    if (durEl) durEl.textContent = product.duration;
+    if (locEl) locEl.textContent = product.location;
+    if (titleEl) titleEl.textContent = product.title;
+    if (priceEl) priceEl.textContent = `${formatIDR(product.price)} / org`;
+    if (descEl) descEl.textContent = product.description;
 
-    modalItinerary.innerHTML = trip.itinerary
-      .map(
-        (step) =>
-          `<li class="flex items-start gap-2"><span class="text-brand-periwinkle font-bold">&bull;</span><span>${step}</span></li>`
-      )
-      .join("");
+    if (itinEl) {
+      itinEl.innerHTML = (product.itinerary || [])
+        .map(
+          (step) => `<li class="flex items-start gap-2"><span class="text-brand-orange font-bold">&bull;</span><span>${step}</span></li>`
+        )
+        .join("");
+    }
+    if (incEl) {
+      incEl.innerHTML = (product.included || [])
+        .map((item) => `<li>&#10003; ${item}</li>`)
+        .join("");
+    }
+    if (excEl) {
+      excEl.innerHTML = (product.excluded || [])
+        .map((item) => `<li>&times; ${item}</li>`)
+        .join("");
+    }
 
-    modalIncludes.innerHTML = trip.includes
-      .map(
-        (item) =>
-          `<li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">&#10003;</span><span>${item}</span></li>`
-      )
-      .join("");
-
-    modalExcludes.innerHTML = trip.excludes
-      .map(
-        (item) =>
-          `<li class="flex items-start gap-2"><span class="text-red-500 font-bold">&times;</span><span>${item}</span></li>`
-      )
-      .join("");
-
-    syncModalPriceAndWa();
-
-    modal.classList.remove("hidden");
-    modal.classList.add("flex");
-    document.body.style.overflow = "hidden";
+    syncModalQty();
+    backdrop?.classList.remove("hidden");
   };
 
-  const closeTripModal = () => {
-    if (!modal) return;
-    modal.classList.add("hidden");
-    modal.classList.remove("flex");
-    document.body.style.overflow = "";
+  const closeModal = () => {
+    backdrop?.classList.add("hidden");
   };
 
-  modalQtyMinus.addEventListener("click", () => {
-    if (modalQty > 1) {
-      modalQty -= 1;
-      syncModalPriceAndWa();
+  document.getElementById("modal-qty-dec")?.addEventListener("click", () => {
+    if (qty > 1) {
+      qty -= 1;
+      syncModalQty();
+    }
+  });
+  document.getElementById("modal-qty-inc")?.addEventListener("click", () => {
+    qty += 1;
+    syncModalQty();
+  });
+
+  document.getElementById("modal-add-cart-btn")?.addEventListener("click", () => {
+    if (activeProduct && window.ABR.addToCartItem) {
+      window.ABR.addToCartItem(activeProduct, qty);
+      closeModal();
+      if (window.ABR.openCartDrawer) window.ABR.openCartDrawer();
     }
   });
 
-  modalQtyPlus.addEventListener("click", () => {
-    modalQty += 1;
-    syncModalPriceAndWa();
-  });
-
-  modalAddCartBtn.addEventListener("click", () => {
-    if (currentModalTrip && window.ABR.cart) {
-      window.ABR.cart.addItem(currentModalTrip, modalQty);
-      closeTripModal();
-      window.ABR.cart.openCart();
-    }
-  });
-
-  closeBtn.addEventListener("click", closeTripModal);
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeTripModal();
+  closeBtn?.addEventListener("click", closeModal);
+  backdrop?.addEventListener("click", (e) => {
+    if (e.target === backdrop) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !modal.classList.contains("hidden")) {
-      closeTripModal();
-    }
+    if (e.key === "Escape") closeModal();
   });
 
-  window.ABR.openTripModal = openTripModal;
-};
+  window.ABR.openDetailModal = openModalById;
 
-window.ABR.renderProductGrid = function renderProductGrid(mount, products) {
-  if (!mount) return;
+  window.ABR.renderProductGrid = function renderProductGrid(container, products) {
+    if (!container || !Array.isArray(products)) return;
 
-  mount.innerHTML = products
-    .map(
-      (trip) => `
-        <article class="bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
-          <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
-            <img
-              src="${trip.image}"
-              alt="${trip.title}"
-              loading="lazy"
-              class="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
-            />
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-navy/85 backdrop-blur-sm text-brand-gold text-xs font-semibold">
-              ${trip.badge}
-            </span>
-          </div>
+    container.innerHTML = products
+      .map(
+        (item) => `
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+              <img
+                src="${item.image}"
+                alt="${item.title}"
+                loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+              />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-navy/85 text-brand-gold text-[11px] font-semibold">
+                ${item.duration}
+              </span>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-brand-orange/90 text-white text-[11px] font-bold">
+                ${item.location}
+              </span>
+            </div>
 
-          <div class="p-6 flex flex-col flex-1">
-            <p class="text-xs font-semibold uppercase tracking-wider text-brand-periwinkle mb-1">
-              ${trip.location} • ${trip.duration}
-            </p>
-            <h3 class="font-serif text-xl text-brand-navy mb-2">${trip.title}</h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
-              ${trip.summary}
-            </p>
-
-            <div class="pt-4 border-t border-slate-100">
-              <div class="mb-3">
-                <span class="block text-xs text-slate-500">Harga per orang</span>
-                <span class="text-xl font-bold text-brand-orangeHover">${trip.priceDisplay}</span>
-                <span class="text-xs text-slate-500">${trip.unit}</span>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl text-brand-navy mb-2">${item.title}</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">${item.shortDesc}</p>
               </div>
 
-              <div class="grid grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  data-detail-id="${trip.id}"
-                  class="py-2.5 px-3 rounded-lg bg-brand-navy hover:bg-slate-800 text-white font-cta text-xs font-bold tracking-wide uppercase transition-colors cursor-pointer"
-                >
-                  Lihat Detail
-                </button>
-                <button
-                  type="button"
-                  data-add-cart-id="${trip.id}"
-                  class="py-2.5 px-3 rounded-lg bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-xs font-bold tracking-wide uppercase transition-colors cursor-pointer"
-                >
-                  + Keranjang
-                </button>
+              <div>
+                <p class="text-xl font-bold text-brand-orange mb-4">${formatIDR(item.price)} <span class="text-xs font-normal text-slate-500">/ org</span></p>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    type="button"
+                    data-detail-id="${item.id}"
+                    class="py-2.5 px-3 rounded-lg bg-brand-navy hover:bg-brand-periwinkle text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors cursor-pointer"
+                  >
+                    LIHAT DETAIL
+                  </button>
+                  <button
+                    type="button"
+                    data-add-cart="${item.id}"
+                    class="py-2.5 px-3 rounded-lg bg-brand-orange hover:bg-brand-orangeHover text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors cursor-pointer"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
               </div>
             </div>
-          </div>
-        </article>
-      `
-    )
-    .join("");
+          </article>
+        `
+      )
+      .join("");
 
-  mount.querySelectorAll("[data-detail-id]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const trip = products.find((t) => t.id === btn.dataset.detailId);
-      if (trip && window.ABR.openTripModal) {
-        window.ABR.openTripModal(trip);
-      }
+    container.querySelectorAll("[data-detail-id]").forEach((btn) => {
+      btn.addEventListener("click", () => openModalById(btn.dataset.detailId));
     });
-  });
 
-  mount.querySelectorAll("[data-add-cart-id]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const trip = products.find((t) => t.id === btn.dataset.addCartId);
-      if (trip && window.ABR.cart) {
-        window.ABR.cart.addItem(trip, 1);
-        window.ABR.cart.openCart();
-      }
+    container.querySelectorAll("[data-add-cart]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (window.ABR.addToCartById) {
+          window.ABR.addToCartById(btn.dataset.addCart, 1);
+        }
+      });
     });
-  });
+  };
 };
