@@ -1891,3 +1891,43 @@ button {
 .vs-opsi-span-row {
   grid-column: 1 / -1;
 }
+
+/* Top-Left Navbar Brand Logo */
+.brand-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.brand-logo-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(241, 126, 24, 0.7);
+  box-shadow: 0 4px 12px rgba(1, 9, 28, 0.25);
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.brand-logo-link:hover .brand-logo-frame {
+  transform: scale(1.05);
+  border-color: var(--brand-gold);
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.brand-logo-text {
+  line-height: 1;
+}

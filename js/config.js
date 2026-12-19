@@ -7,6 +7,10 @@ window.ABR.getCategoryUrl = function getCategoryUrl(slug) {
   return isFileProtocol ? `${basePath}paket/${slug}/index.html` : `/paket/${slug}/`;
 };
 
+window.ABR.getAssetUrl = function getAssetUrl(assetPath) {
+  return isFileProtocol ? `${basePath}${assetPath}` : `/${assetPath}`;
+};
+
 window.ABR.getPaketTourUrl = function getPaketTourUrl() {
   return isFileProtocol ? `${basePath}paket/tour/index.html` : "/paket/tour/";
 };
@@ -36,7 +40,9 @@ window.ABR.CONFIG = {
   brand: {
     prefix: "ABR",
     accent: "TOUR",
-    href: window.ABR.getHomeUrl()
+    href: window.ABR.getHomeUrl(),
+    logoSrc: window.ABR.getAssetUrl("assets/logo-abr.jpg"),
+    logoAlt: "Logo ABR Tour & Travel"
   },
   promoBanner: {
     storageKey: "abr_promo_dismissed_v1",

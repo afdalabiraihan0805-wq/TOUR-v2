@@ -110,8 +110,17 @@ window.ABR.initHeader = function initHeader() {
   mount.innerHTML = `
     <nav id="main-navbar" class="py-4 transition-all duration-300" aria-label="Navigasi utama">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
-        <a href="${brand.href}" class="font-serif text-2xl tracking-wide text-white whitespace-nowrap">
-          ${brand.prefix} <span class="text-brand-orange">${brand.accent}</span>
+        <a href="${brand.href}" class="brand-logo-link font-serif text-2xl tracking-wide text-white whitespace-nowrap">
+          <span class="brand-logo-frame">
+            <img
+              src="${brand.logoSrc}"
+              alt="${brand.logoAlt || "Logo ABR Tour"}"
+              width="40"
+              height="40"
+              class="brand-logo-img"
+            />
+          </span>
+          <span class="brand-logo-text">${brand.prefix} <span class="text-brand-orange">${brand.accent}</span></span>
         </a>
 
         <ul class="hidden lg:flex items-center gap-6">
