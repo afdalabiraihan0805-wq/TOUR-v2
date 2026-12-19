@@ -28,6 +28,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (window.ABR && typeof window.ABR.initBlogPage === "function") {
       window.ABR.initBlogPage();
     }
+  } else if (pageKey === "paket-tour") {
+    if (window.ABR && typeof window.ABR.initPaketTourPage === "function") {
+      window.ABR.initPaketTourPage();
+    }
   } else if (pageKey === "opsi-menu") {
     if (window.ABR && typeof window.ABR.initOpsiMenuPage === "function") {
       window.ABR.initOpsiMenuPage();

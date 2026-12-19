@@ -360,7 +360,7 @@ window.ABR = window.ABR || {};
               Opsi Menu &amp; Katalog Lengkap
             </h1>
             <p class="text-white/90 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
-              Jelajahi seluruh 24 paket wisata dari 4 kategori, layanan Rental Mobil + Driver, hingga paket Kombo 7 Keajaiban Nusantara cicilan 3x.
+              Jelajahi seluruh 24 paket wisata dari 4 kategori, layanan Rental Mobil + Driver, serta Paket Budaya &amp; Kuliner dan Paket Tour dengan cicilan 3x.
             </p>
           </div>
         </div>
@@ -682,5 +682,171 @@ window.ABR = window.ABR || {};
         });
       });
     }
+  };
+
+  window.ABR.initPaketTourPage = function initPaketTourPage() {
+    const data = window.ABR.LANDING_DATA;
+    if (!data || !data.categoryPages) return;
+
+    const homeHref = window.ABR.getHomeUrl();
+    const heroMount = document.getElementById("paket-tour-hero");
+    if (heroMount) {
+      heroMount.innerHTML = `
+        <div class="hero-banner relative overflow-hidden pt-48 sm:pt-52 pb-20 bg-brand-navy text-white">
+          <img
+            src="${data.hero.bgPrimary}"
+            alt="Paket Tour Open Trip & Private Trip ABR Tour"
+            class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-[#01091C]/70 via-[#01091C]/55 to-[#0B132B]/85"></div>
+          <div class="hero-zoom-content relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
+            <p class="text-xs font-semibold uppercase tracking-widest text-brand-gold mb-3">
+              <a href="${homeHref}" class="hover:underline">Beranda</a>
+              <span class="mx-2 text-white/50">/</span>
+              <span class="text-white">Paket Tour</span>
+            </p>
+            <div class="mb-5">
+              <a
+                href="${homeHref}"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/15 hover:bg-brand-orange border border-white/25 text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors"
+              >
+                &larr; Kembali ke Beranda
+              </a>
+            </div>
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-white mb-4">
+              Paket Tour
+            </h1>
+            <p class="text-white/90 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
+              Pilihan lengkap Paket Tour Open Trip &amp; Private Trip Nusantara: Bromo, Dieng, Ijen, Rinjani, Labuan Bajo, Bali, Lombok, Raja Ampat, hingga wisata sepeda alam.
+            </p>
+          </div>
+        </div>
+      `;
+      mountBannerSpacing(heroMount);
+    }
+
+    const groups = [
+      {
+        slug: "open-trip",
+        title: "Open Trip Pilihan",
+        products: data.openTrips || []
+      },
+      {
+        slug: "gunung-alam",
+        title: "Gunung & Alam",
+        products: (data.categoryPages["gunung-alam"] && data.categoryPages["gunung-alam"].products) || []
+      },
+      {
+        slug: "tour-sepeda-alam",
+        title: "Tour Sepeda Alam",
+        products: (data.categoryPages["tour-sepeda-alam"] && data.categoryPages["tour-sepeda-alam"].products) || []
+      },
+      {
+        slug: "budaya-kuliner",
+        title: "Budaya & Kuliner",
+        products: (data.categoryPages["budaya-kuliner"] && data.categoryPages["budaya-kuliner"].products) || []
+      }
+    ];
+
+    const seen = new Set();
+    const allTours = [];
+    groups.forEach((g) => {
+      g.products.forEach((p) => {
+        const tagged = { ...p, groupSlug: g.slug };
+        const key = p.title.trim().toLowerCase();
+        if (!seen.has(key)) {
+          seen.add(key);
+          allTours.push(tagged);
+        }
+      });
+    });
+
+    const filterMount = document.getElementById("paket-tour-filters");
+    const gridMount = document.getElementById("paket-tour-grid");
+    const searchInput = document.getElementById("paket-tour-search");
+    const sortSelect = document.getElementById("paket-tour-sort");
+    const countEl = document.getElementById("paket-tour-count");
+    let activeGroup = "all";
+
+    const renderTours = () => {
+      if (filterMount) {
+        const tabs = [{ slug: "all", title: `Semua Paket Tour (${allTours.length})` }, ...groups];
+        filterMount.innerHTML = tabs
+          .map(
+            (t) => `
+              <button
+                type="button"
+                data-tour-group="${t.slug}"
+                class="category-tab-pill cursor-pointer ${activeGroup === t.slug ? "is-active" : ""}"
+              >
+                ${t.title}
+              </button>
+            `
+          )
+          .join("");
+        filterMount.querySelectorAll("[data-tour-group]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeGroup = btn.dataset.tourGroup || "all";
+            renderTours();
+          });
+        });
+      }
+
+      if (!gridMount || !window.ABR.renderProductGrid) return;
+      const q = (searchInput?.value || "").trim().toLowerCase();
+      const sortBy = sortSelect?.value || "default";
+
+      let sourceList =
+        activeGroup === "all"
+          ? allTours
+          : (groups.find((g) => g.slug === activeGroup)?.products || []);
+
+      let items = sourceList.filter((item) => {
+        if (!q) return true;
+        return (
+          item.title.toLowerCase().includes(q) ||
+          item.location.toLowerCase().includes(q) ||
+          (item.shortDesc || "").toLowerCase().includes(q)
+        );
+      });
+
+      if (sortBy === "price-asc") {
+        items = [...items].sort((a, b) => a.price - b.price);
+      } else if (sortBy === "price-desc") {
+        items = [...items].sort((a, b) => b.price - a.price);
+      }
+
+      if (countEl) {
+        countEl.textContent = `Menampilkan ${items.length} Paket Tour`;
+      }
+
+      if (items.length === 0) {
+        gridMount.innerHTML = `
+          <div class="category-empty-state">
+            <p class="font-serif text-2xl text-brand-navy mb-2">Paket tour tidak ditemukan</p>
+            <p class="text-sm text-slate-600 mb-4">Coba kata kunci lain atau tampilkan kembali seluruh Paket Tour.</p>
+            <button
+              type="button"
+              id="paket-tour-reset"
+              class="px-5 py-2.5 rounded-lg bg-brand-navy hover:bg-brand-orange text-white font-cta text-xs font-bold uppercase tracking-wide transition-colors cursor-pointer"
+            >
+              Tampilkan Semua Paket Tour
+            </button>
+          </div>
+        `;
+        document.getElementById("paket-tour-reset")?.addEventListener("click", () => {
+          activeGroup = "all";
+          if (searchInput) searchInput.value = "";
+          renderTours();
+        });
+        return;
+      }
+
+      window.ABR.renderProductGrid(gridMount, items);
+    };
+
+    if (searchInput) searchInput.addEventListener("input", renderTours);
+    if (sortSelect) sortSelect.addEventListener("change", renderTours);
+    renderTours();
   };
 })();

@@ -32,6 +32,7 @@ window.ABR.initFooter = function initFooter() {
           <h3 class="font-serif text-lg text-white mb-3">Paket Wisata</h3>
           <ul class="space-y-2 text-sm text-white/80">
             <li><a href="${homeUrl()}" class="hover:text-brand-orange transition-colors">Beranda</a></li>
+            <li><a href="${window.ABR.getPaketTourUrl ? window.ABR.getPaketTourUrl() : catUrl("tour")}" class="hover:text-brand-orange transition-colors">Paket Tour</a></li>
             <li><a href="${catUrl("gunung-alam")}" class="hover:text-brand-orange transition-colors">Paket Gunung &amp; Alam</a></li>
             <li><a href="${catUrl("tour-sepeda-alam")}" class="hover:text-brand-orange transition-colors">Paket Tour Sepeda Alam</a></li>
             <li><a href="${catUrl("foto-dokumentasi")}" class="hover:text-brand-orange transition-colors">Paket Foto Dokumentasi</a></li>

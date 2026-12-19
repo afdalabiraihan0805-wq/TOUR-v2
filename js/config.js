@@ -7,6 +7,10 @@ window.ABR.getCategoryUrl = function getCategoryUrl(slug) {
   return isFileProtocol ? `${basePath}paket/${slug}/index.html` : `/paket/${slug}/`;
 };
 
+window.ABR.getPaketTourUrl = function getPaketTourUrl() {
+  return isFileProtocol ? `${basePath}paket/tour/index.html` : "/paket/tour/";
+};
+
 window.ABR.getBlogUrl = function getBlogUrl() {
   return isFileProtocol ? `${basePath}blog/index.html` : "/blog";
 };
@@ -37,7 +41,7 @@ window.ABR.CONFIG = {
   promoBanner: {
     storageKey: "abr_promo_dismissed_v1",
     badge: "OPEN TRIP 2026",
-    text: "Paket Kombo 7 Keajaiban Nusantara bisa dicicil 3x — Mulai IDR 350rb!",
+    text: "Paket Kombo Budaya & Kuliner dan Paket Tour bisa dicicil 3x — Mulai IDR 350rb!",
     ctaLabel: "Tanya Promo",
     ctaHref:
       "https://wa.me/6287715903938?text=Halo%20ABR%20Tour%2C%20saya%20ingin%20tanya%20promo%20Open%20Trip%202026."
@@ -63,8 +67,8 @@ window.ABR.CONFIG = {
     { label: "Home", href: window.ABR.getHomeUrl(), key: "home" },
     { label: "Blog", href: window.ABR.getBlogUrl(), key: "blog" },
     { label: "Tentang", href: window.ABR.getAboutUrl(), key: "tentang" },
-    { label: "Keajaiban Nusantara", href: window.ABR.getCategoryUrl("budaya-kuliner"), key: "budaya-kuliner" },
-    { label: "Surga Tersembunyi", href: window.ABR.getCategoryUrl("gunung-alam"), key: "gunung-alam" },
+    { label: "Paket Budaya & Kuliner", href: window.ABR.getCategoryUrl("budaya-kuliner"), key: "budaya-kuliner" },
+    { label: "Paket Tour", href: window.ABR.getPaketTourUrl(), key: "paket-tour" },
     { label: "Opsi Menu", href: window.ABR.getOpsiMenuUrl(), key: "opsi-menu" },
     {
       label: "Contact Us",

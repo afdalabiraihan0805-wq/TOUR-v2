@@ -979,6 +979,7 @@ button {
 #about-team-grid,
 #blog-grid,
 #opsi-menu-grid,
+#paket-tour-grid,
 #rental-fleet-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -990,6 +991,7 @@ button {
   #about-team-grid,
   #blog-grid,
   #opsi-menu-grid,
+  #paket-tour-grid,
   #rental-fleet-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1000,6 +1002,7 @@ button {
   #about-team-grid,
   #blog-grid,
   #opsi-menu-grid,
+  #paket-tour-grid,
   #rental-fleet-grid {
     grid-template-columns: 1fr;
   }
