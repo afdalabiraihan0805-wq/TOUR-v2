@@ -1544,3 +1544,347 @@ button {
 .csf-wa-btn:hover {
   background-color: #1ebe5b;
 }
+
+/* 3-Product 20s Video Showcase (Home, Blog, Opsi Menu) */
+.vs-wide-card {
+  background-color: #0b132b;
+  color: #ffffff;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(11, 19, 43, 0.18);
+}
+
+.vs-wide-grid {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+}
+
+@media (max-width: 1023px) {
+  .vs-wide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vs-stage {
+  position: relative;
+  overflow: hidden;
+  background-color: #0b132b;
+}
+
+.vs-stage--wide {
+  min-height: 360px;
+}
+
+.vs-stage--card {
+  aspect-ratio: 16 / 10;
+}
+
+.vs-fallback-img,
+.vs-video-el {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.vs-fallback-img {
+  z-index: 1;
+}
+
+.vs-video-el {
+  z-index: 2;
+}
+
+.vs-stage-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: linear-gradient(to top, rgba(1, 9, 28, 0.86) 0%, rgba(1, 9, 28, 0.22) 52%, rgba(1, 9, 28, 0.48) 100%);
+  pointer-events: none;
+}
+
+.vs-wide-topbar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 76px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.vs-top-pill,
+.vs-loop-pill,
+.vs-play-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.vs-top-pill {
+  position: relative;
+  z-index: 5;
+  background: rgba(11, 19, 43, 0.82);
+  color: #f7b801;
+  border: 1px solid rgba(247, 184, 1, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.vs-stage--card .vs-top-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.vs-loop-pill {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(4px);
+}
+
+.vs-play-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 6;
+  background: rgba(11, 19, 43, 0.82);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+}
+
+.vs-play-pill:hover {
+  background-color: var(--brand-orange);
+  border-color: var(--brand-orange);
+}
+
+.vs-stage-caption {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 16px;
+  z-index: 5;
+  color: #ffffff;
+}
+
+.vs-scene-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background-color: var(--brand-orange);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.vs-stage-title {
+  margin: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.vs-stage-title--lg {
+  font-size: 1.65rem;
+}
+
+.vs-stage-sub {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.vs-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 6;
+}
+
+.vs-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #f17e18, #f7b801);
+  transition: width 0.08s linear;
+}
+
+.vs-wide-sidebar {
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.95rem;
+  background-color: #0b132b;
+}
+
+.vs-sidebar-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.vs-sidebar-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f7b801;
+}
+
+.vs-sidebar-heading {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin-top: 2px;
+}
+
+.vs-clock-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f7b801;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vs-chapter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vs-chapter-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.vs-chapter-btn:hover {
+  border-color: rgba(241, 126, 24, 0.6);
+}
+
+.vs-chapter-btn.is-active {
+  background: rgba(241, 126, 24, 0.16);
+  border-color: #f17e18;
+}
+
+.vs-chapter-thumb {
+  width: 52px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.vs-chapter-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.vs-chapter-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #f7b801;
+}
+
+.vs-chapter-title {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 15px;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.vs-chapter-sub {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 2px;
+}
+
+.vs-sidebar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.vs-book-btn {
+  flex: 1;
+  padding: 11px 16px;
+  border-radius: 10px;
+  background-color: var(--brand-orange);
+  color: #ffffff;
+  font-family: "Open Sans", "DM Sans", sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.vs-book-btn:hover {
+  background-color: var(--brand-orange-hover);
+}
+
+.vs-wa-btn {
+  padding: 11px 14px;
+  border-radius: 10px;
+  background-color: #25d366;
+  color: #0b132b;
+  font-family: "Open Sans", "DM Sans", sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vs-wa-btn:hover {
+  background-color: #1ebe5b;
+}
+
+.vs-mini-pill {
+  padding: 3px 9px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+}
+
+.vs-mini-pill.is-active {
+  background: #0b132b;
+  color: #f7b801;
+  border-color: #0b132b;
+}
+
+.vs-opsi-span-row {
+  grid-column: 1 / -1;
+}

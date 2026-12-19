@@ -321,6 +321,15 @@ window.ABR = window.ABR || {};
           if (post) openArticleModal(post);
         });
       });
+
+      // Selipkan video produk 20 detik di dalam daftar artikel Blog, antara artikel ke-1 dan ke-2
+      if (window.ABR.renderVideoShowcase && gridMount.children.length > 0) {
+        const videoSlot = document.createElement("div");
+        videoSlot.id = "blog-inline-video";
+        const secondArticle = gridMount.children[1] || null;
+        gridMount.insertBefore(videoSlot, secondArticle);
+        window.ABR.renderVideoShowcase(videoSlot, { variant: "card" });
+      }
     };
 
     renderPosts();
@@ -444,6 +453,19 @@ window.ABR = window.ABR || {};
       }
 
       window.ABR.renderProductGrid(gridMount, items);
+
+      // Selipkan video produk 20 detik langsung di dalam daftar isi Opsi Menu
+      if (window.ABR.renderVideoShowcase) {
+        const opsiVideoSlot = document.createElement("div");
+        opsiVideoSlot.id = "opsi-inline-video";
+        opsiVideoSlot.className = "vs-opsi-span-row";
+        const afterFirstRow = gridMount.children[3] || null;
+        gridMount.insertBefore(opsiVideoSlot, afterFirstRow);
+        window.ABR.renderVideoShowcase(opsiVideoSlot, {
+          variant: "wide",
+          headingLabel: "VIDEO SHOWCASE PAKET PILIHAN • 20 DETIK"
+        });
+      }
     };
 
     if (searchInput) searchInput.addEventListener("input", renderCatalog);

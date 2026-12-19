@@ -40,6 +40,19 @@ window.ABR.initLandingSections = function initLandingSections() {
       .join("");
   }
 
+  // 1B. VIDEO PRODUK 3 DESTINASI (DI ANTARA SECTION DESTINASI DI TENGAH HOME)
+  const homeVideoMount = document.getElementById("home-video-showcase");
+  if (homeVideoMount && window.ABR.renderVideoShowcase) {
+    homeVideoMount.innerHTML = `<div class="max-w-6xl mx-auto px-4 sm:px-6"><div id="home-video-inner"></div></div>`;
+    const inner = document.getElementById("home-video-inner");
+    if (inner) {
+      window.ABR.renderVideoShowcase(inner, {
+        variant: "wide",
+        headingLabel: "VIDEO PRODUK DESTINASI • 20 DETIK"
+      });
+    }
+  }
+
   // 2. BAGIAN OPEN TRIP UTAMA (6 PRODUK)
   const tripMount = document.getElementById("open-trip-grid");
   if (tripMount && window.ABR.renderProductGrid) {
