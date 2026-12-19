@@ -40,6 +40,10 @@ document.addEventListener("DOMContentLoaded", () => {
     window.ABR.initLandingSections();
   }
 
+  if (window.ABR && typeof window.ABR.initComplaintSection === "function") {
+    window.ABR.initComplaintSection();
+  }
+
   if (window.ABR && typeof window.ABR.initFooter === "function") {
     window.ABR.initFooter();
   }
